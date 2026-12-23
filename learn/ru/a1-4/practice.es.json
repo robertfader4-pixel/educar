@@ -1,0 +1,291 @@
+{
+ "title": "Где каток?",
+ "subtitle": "¿Где…? El caso preposicional tras в / на, preposiciones de lugar, есть, la ciudad.",
+ "speak": "ru-RU",
+ "hero": "learn/img/l-novels-tajna-semi-fader-cover-jpg.webp",
+ "hearts": 5,
+ "ui": {
+  "start": "Empezar",
+  "check": "Comprobar",
+  "next": "Continuar",
+  "skip": "No lo sé",
+  "retry": "Intentar de nuevo",
+  "again": "Repetir la unidad",
+  "back": "Volver a la unidad",
+  "great": [
+   "¡Muy bien!",
+   "¡Perfecto!",
+   "¡Correcto!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Respuesta correcta:",
+  "almost": "¡Casi! Fijate en los acentos:",
+  "done": "¡Unidad completada!",
+  "lost": "Te quedaste sin corazones",
+  "lostP": "No pasa nada: cada error es una palabra nueva que ya conocés un poco mejor.",
+  "xp": "XP total",
+  "acc": "Precisión",
+  "time": "Tiempo",
+  "ex": "{n} ejercicios",
+  "min": "≈ 7 minutos",
+  "hearts": "corazones",
+  "best": "Tu mejor resultado",
+  "tap": "Tocá las palabras en orden",
+  "type": "Escribí acá…",
+  "perfect": "¡Ni un solo error!",
+  "good": "¡Muy buen trabajo!",
+  "ok": "¡Bien hecho! Repetí la unidad para mejorar tu precisión.",
+  "sound": "Sonido",
+  "listen": "Escuchar",
+  "meaning": "Significa:",
+  "yes": "Verdadero",
+  "no": "Falso",
+  "score": "Puntaje",
+  "level": "Tu nivel"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Uní los pares",
+   "pairs": [
+    [
+     "улица",
+     "calle"
+    ],
+    [
+     "площадь",
+     "plaza"
+    ],
+    [
+     "каток",
+     "pista de patinaje"
+    ],
+    [
+     "вокзал",
+     "estación"
+    ],
+    [
+     "магазин",
+     "negocio"
+    ]
+   ]
+  },
+  {
+   "type": "fill",
+   "prompt": "Completá con la palabra que falta",
+   "before": "Луис и Наталья в",
+   "after": "",
+   "options": [
+    "Москве",
+    "Москва",
+    "Москву"
+   ],
+   "answer": 0,
+   "es": "Luis y Natalia están en Moscú."
+  },
+  {
+   "type": "fill",
+   "prompt": "Completá con la palabra que falta",
+   "before": "Каток в",
+   "after": "",
+   "options": [
+    "парке",
+    "парк",
+    "парка"
+   ],
+   "answer": 0,
+   "es": "La pista está en el parque."
+  },
+  {
+   "type": "fill",
+   "prompt": "Completá con la palabra que falta",
+   "before": "Подруга Натальи",
+   "after": "работе.",
+   "options": [
+    "на",
+    "в",
+    "у"
+   ],
+   "answer": 0,
+   "es": "La amiga de Natalia está en el trabajo."
+  },
+  {
+   "type": "fill",
+   "prompt": "Completá con la palabra que falta",
+   "before": "Мы на",
+   "after": "",
+   "options": [
+    "улице",
+    "улица",
+    "улицу"
+   ],
+   "answer": 0,
+   "es": "Estamos en la calle."
+  },
+  {
+   "type": "fill",
+   "prompt": "Completá con la palabra que falta",
+   "before": "",
+   "after": "метро?",
+   "options": [
+    "Где",
+    "Кто",
+    "Что"
+   ],
+   "answer": 0,
+   "es": "¿Dónde está el metro?"
+  },
+  {
+   "type": "fill",
+   "prompt": "Completá con la palabra que falta",
+   "before": "Здесь",
+   "after": "кафе?",
+   "options": [
+    "есть",
+    "нет есть",
+    "есть ли нет"
+   ],
+   "answer": 0,
+   "es": "¿Hay un café acá?"
+  },
+  {
+   "type": "choice",
+   "prompt": "¿Qué significa?",
+   "word": "напротив",
+   "options": [
+    "enfrente",
+    "detrás",
+    "debajo"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "prompt": "¿Qué significa?",
+   "word": "Это далеко?",
+   "options": [
+    "¿Queda lejos?",
+    "¿Es acá?",
+    "¿Es grande?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "¿Cómo se dice?",
+   "word": "en el café",
+   "options": [
+    "в кафе",
+    "в кафу",
+    "на кафе"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "prompt": "Traducí",
+   "es": "Estamos en el centro.",
+   "answer": [
+    "Мы",
+    "в",
+    "центре"
+   ],
+   "extra": [
+    "на",
+    "центр"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Elegí la respuesta correcta",
+   "question": "Где каток?",
+   "es": "¿Dónde está la pista de patinaje?",
+   "options": [
+    "В парке.",
+    "На вокзале.",
+    "В Мендосе."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "prompt": "¿Qué significa?",
+   "word": "на углу",
+   "options": [
+    "en la esquina",
+    "en el puente",
+    "en casa"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "¿Verdadero o falso?",
+   "statement": "В Москве холодный зимний день.",
+   "answer": true,
+   "why": "«В Москве стоял холодный зимний день»."
+  },
+  {
+   "type": "write",
+   "prompt": "Escribilo",
+   "es": "acá",
+   "answers": [
+    "здесь",
+    "тут"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Escribilo",
+   "es": "¿Dónde está el metro?",
+   "answers": [
+    "Где метро?",
+    "Где метро",
+    "Где находится метро?"
+   ]
+  },
+  {
+   "type": "tf",
+   "prompt": "¿Verdadero o falso?",
+   "statement": "«Кафе» меняет окончание: «в кафу».",
+   "answer": false,
+   "why": "Кафе y метро no cambian: в кафе, в метро."
+  }
+ ],
+ "keyboard": [
+  "а",
+  "б",
+  "в",
+  "г",
+  "д",
+  "е",
+  "ё",
+  "ж",
+  "з",
+  "и",
+  "й",
+  "к",
+  "л",
+  "м",
+  "н",
+  "о",
+  "п",
+  "р",
+  "с",
+  "т",
+  "у",
+  "ф",
+  "х",
+  "ц",
+  "ч",
+  "ш",
+  "щ",
+  "ъ",
+  "ы",
+  "ь",
+  "э",
+  "ю",
+  "я"
+ ]
+}

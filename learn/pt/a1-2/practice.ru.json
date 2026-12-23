@@ -1,0 +1,272 @@
+{
+ "title": "Eu jogo futebol",
+ "subtitle": "Профессии, правильные глаголы -ar/-er/-ir, отрицание, вопросы, числа.",
+ "speak": "pt-BR",
+ "hero": "learn/img/l-novels-do-outro-lado-do-mundo-cover-jpg.webp",
+ "hearts": 5,
+ "ui": {
+  "start": "Начать",
+  "check": "Проверить",
+  "next": "Дальше",
+  "skip": "Не знаю",
+  "retry": "Попробовать ещё раз",
+  "again": "Пройти ещё раз",
+  "back": "Вернуться к уроку",
+  "great": [
+   "¡Muy bien! Отлично!",
+   "¡Perfecto!",
+   "¡Correcto! Верно!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Правильный ответ:",
+  "almost": "Почти! Обратите внимание на ударения:",
+  "done": "Урок пройден!",
+  "lost": "Сердечки закончились",
+  "lostP": "Ничего страшного: каждая ошибка — это слово, которое вы теперь знаете чуть лучше.",
+  "xp": "Всего XP",
+  "acc": "Точность",
+  "time": "Время",
+  "ex": "{n} упражнений",
+  "min": "≈ 7 минут",
+  "hearts": "сердечек",
+  "best": "Ваш лучший результат",
+  "tap": "Нажимайте на слова по порядку",
+  "type": "Пишите здесь…",
+  "perfect": "Ни одной ошибки! ¡Increíble!",
+  "good": "Отличная работа!",
+  "ok": "Хорошо! Пройдите урок ещё раз, чтобы улучшить точность.",
+  "sound": "Звук",
+  "listen": "Слушать",
+  "meaning": "Значение:",
+  "yes": "Верно",
+  "no": "Неверно",
+  "score": "Баллы",
+  "level": "Ваш уровень"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Соедините пары",
+   "pairs": [
+    [
+     "trabalhar",
+     "работать"
+    ],
+    [
+     "estudar",
+     "учиться"
+    ],
+    [
+     "morar",
+     "жить"
+    ],
+    [
+     "escrever",
+     "писать"
+    ],
+    [
+     "jogar",
+     "играть"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "O que você faz?",
+   "options": [
+    "Чем ты занимаешься?",
+    "Где ты живёшь?",
+    "Сколько тебе лет?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Luiz",
+   "after": "futebol com amigos.",
+   "options": [
+    "joga",
+    "jogo",
+    "jogam"
+   ],
+   "answer": 0,
+   "es": "Луис играет в футбол с друзьями."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Eu",
+   "after": "no Brasil.",
+   "options": [
+    "moro",
+    "mora",
+    "moramos"
+   ],
+   "answer": 0,
+   "es": "Я живу в Бразилии."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Nós",
+   "after": "português.",
+   "options": [
+    "falamos",
+    "falam",
+    "falo"
+   ],
+   "answer": 0,
+   "es": "Мы говорим по-португальски."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Você",
+   "after": "russo?",
+   "options": [
+    "fala",
+    "falo",
+    "falam"
+   ],
+   "answer": 0,
+   "es": "Ты говоришь по-русски?",
+   "why": "С você — форма 3-го лица."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Natalia e Luiz",
+   "after": "pela internet.",
+   "options": [
+    "conversam",
+    "conversa",
+    "conversamos"
+   ],
+   "answer": 0,
+   "es": "Наталья и Луис общаются по интернету."
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "Я не говорю по-русски.",
+   "options": [
+    "Eu não falo russo.",
+    "Eu falo não russo.",
+    "Eu não falar russo."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "Я врач (женщина).",
+   "options": [
+    "Sou médica.",
+    "Sou uma médica.",
+    "Estou médica."
+   ],
+   "answer": 0,
+   "why": "Перед профессией артикль не нужен."
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите",
+   "es": "Мне 20 лет.",
+   "answer": [
+    "Eu",
+    "tenho",
+    "20",
+    "anos"
+   ],
+   "extra": [
+    "sou",
+    "tem"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Выберите правильный ответ",
+   "question": "Quantos anos tem Luiz?",
+   "es": "Сколько лет Луису?",
+   "options": [
+    "Ele tem 20 anos.",
+    "Ele tem 30 anos.",
+    "Eu tenho 20 anos."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "vinte e cinco",
+   "options": [
+    "двадцать пять",
+    "пятнадцать",
+    "пятьдесят"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Ela tem",
+   "after": "irmãs.",
+   "options": [
+    "duas",
+    "dois",
+    "dos"
+   ],
+   "answer": 0,
+   "es": "У неё две сестры."
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "Luiz tem muito dinheiro para a passagem.",
+   "answer": false,
+   "why": "Наоборот: у Луиса нет денег на билет."
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "Я учусь.",
+   "answers": [
+    "Eu estudo",
+    "Estudo"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "Сколько тебе лет?",
+   "answers": [
+    "Quantos anos você tem?",
+    "Quantos anos você tem"
+   ]
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "Natalia aprende português todos os dias.",
+   "answer": true,
+   "why": "«Eu aprendo português todos os dias»."
+  }
+ ],
+ "keyboard": [
+  "á",
+  "â",
+  "ã",
+  "à",
+  "ç",
+  "é",
+  "ê",
+  "í",
+  "ó",
+  "ô",
+  "õ",
+  "ú"
+ ]
+}

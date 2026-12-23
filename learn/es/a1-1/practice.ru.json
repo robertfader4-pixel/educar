@@ -1,0 +1,293 @@
+{
+ "title": "¡Hola! Me llamo Natalia",
+ "subtitle": "Приветствия, знакомство, местоимения и глагол SER. Пройдите урок без ошибок, чтобы получить бонус!",
+ "speak": "es-ES",
+ "hero": "learn/img/l-novels-el-misterio-de-los-fader-cover-jpg.webp",
+ "hearts": 5,
+ "keyboard": [
+  "á",
+  "é",
+  "í",
+  "ó",
+  "ú",
+  "ñ",
+  "ü",
+  "¿",
+  "¡"
+ ],
+ "ui": {
+  "start": "Начать",
+  "check": "Проверить",
+  "next": "Дальше",
+  "skip": "Не знаю",
+  "retry": "Попробовать ещё раз",
+  "again": "Пройти ещё раз",
+  "back": "Вернуться к уроку",
+  "great": [
+   "¡Muy bien! Отлично!",
+   "¡Perfecto!",
+   "¡Correcto! Верно!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Правильный ответ:",
+  "almost": "Почти! Обратите внимание на ударения:",
+  "done": "Урок пройден!",
+  "lost": "Сердечки закончились",
+  "lostP": "Ничего страшного: каждая ошибка — это слово, которое вы теперь знаете чуть лучше.",
+  "xp": "Всего XP",
+  "acc": "Точность",
+  "time": "Время",
+  "ex": "{n} упражнений",
+  "min": "≈ 7 минут",
+  "hearts": "сердечек",
+  "best": "Ваш лучший результат",
+  "tap": "Нажимайте на слова по порядку",
+  "type": "Пишите здесь…",
+  "perfect": "Ни одной ошибки! ¡Increíble!",
+  "good": "Отличная работа!",
+  "ok": "Хорошо! Пройдите урок ещё раз, чтобы улучшить точность.",
+  "sound": "Звук",
+  "listen": "Слушать",
+  "meaning": "Значение:",
+  "yes": "Верно",
+  "no": "Неверно",
+  "score": "Баллы",
+  "level": "Ваш уровень"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Соедините пары",
+   "pairs": [
+    [
+     "hola",
+     "привет"
+    ],
+    [
+     "adiós",
+     "до свидания"
+    ],
+    [
+     "gracias",
+     "спасибо"
+    ],
+    [
+     "hasta mañana",
+     "до завтра"
+    ],
+    [
+     "buenas noches",
+     "спокойной ночи"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "Buenos días",
+   "options": [
+    "Доброе утро",
+    "Спокойной ночи",
+    "До завтра"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать по-испански?",
+   "word": "Меня зовут Луис",
+   "options": [
+    "Me llamo Luis",
+    "Soy de Luis",
+    "Te llamas Luis"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Yo",
+   "after": "Natalia.",
+   "options": [
+    "soy",
+    "eres",
+    "es"
+   ],
+   "answer": 0,
+   "es": "Я — Наталья."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Luis",
+   "after": "de Mendoza.",
+   "options": [
+    "es",
+    "son",
+    "somos"
+   ],
+   "answer": 0,
+   "es": "Луис из Мендосы."
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "Encantada",
+   "options": [
+    "Очень приятно (говорит женщина)",
+    "Очень приятно (говорит мужчина)",
+    "До встречи"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Natalia es",
+   "after": ".",
+   "options": [
+    "rusa",
+    "ruso",
+    "rusos"
+   ],
+   "answer": 0,
+   "es": "Наталья — русская.",
+   "why": "Наталья — женщина, поэтому rusa."
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите на испанский",
+   "es": "Как тебя зовут?",
+   "answer": [
+    "¿Cómo",
+    "te",
+    "llamas?"
+   ],
+   "extra": [
+    "me",
+    "eres"
+   ]
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Natalia y Tatiana",
+   "after": "rusas.",
+   "options": [
+    "son",
+    "es",
+    "sois"
+   ],
+   "answer": 0,
+   "es": "Наталья и Татьяна — русские."
+  },
+  {
+   "type": "story",
+   "prompt": "Выберите правильный ответ",
+   "question": "¿De dónde es Luis?",
+   "es": "Откуда Луис?",
+   "options": [
+    "Es de Mendoza.",
+    "Es de Moscú.",
+    "Soy de Mendoza."
+   ],
+   "answer": 0,
+   "why": "Луис — аргентинец из Мендосы."
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать по-испански?",
+   "word": "Вы (вежливо, одному человеку)",
+   "options": [
+    "usted",
+    "vosotros",
+    "tú"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Nosotros",
+   "after": "amigos.",
+   "options": [
+    "somos",
+    "son",
+    "sois"
+   ],
+   "answer": 0,
+   "es": "Мы друзья."
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "Luis es ruso.",
+   "answer": false,
+   "why": "Луис — аргентинец: Luis es argentino."
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите на испанский",
+   "es": "Я из Москвы.",
+   "answer": [
+    "Soy",
+    "de",
+    "Moscú"
+   ],
+   "extra": [
+    "es",
+    "en"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Выберите правильный ответ",
+   "question": "— ¿Cómo estás, Natalia?",
+   "es": "Как дела, Наталья?",
+   "options": [
+    "Muy bien, gracias.",
+    "Me llamo Natalia.",
+    "Soy de Moscú."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите по-испански",
+   "es": "Спасибо",
+   "answers": [
+    "gracias"
+   ]
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "¿De dónde sos?",
+   "options": [
+    "Откуда ты? (по-аргентински)",
+    "Как тебя зовут?",
+    "Как дела?"
+   ],
+   "answer": 0,
+   "why": "Sos — аргентинская форма вместо eres."
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "Natalia es de Moscú.",
+   "answer": true,
+   "why": "Наталья — москвичка."
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите по-испански",
+   "es": "Я аргентинец.",
+   "hint": "Используйте глагол ser",
+   "answers": [
+    "Soy argentino",
+    "Yo soy argentino"
+   ]
+  }
+ ]
+}

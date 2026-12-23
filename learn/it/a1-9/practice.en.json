@@ -1,0 +1,302 @@
+{
+ "title": "Quanto costa?",
+ "subtitle": "Shopping, numbers from 100, colours, clothes, questo / quello.",
+ "speak": "it-IT",
+ "hero": "learn/img/l-novels-la-nevicata-rosa-cover-jpg.webp",
+ "hearts": 5,
+ "ui": {
+  "start": "Start",
+  "check": "Check",
+  "next": "Continue",
+  "skip": "I don't know",
+  "retry": "Try again",
+  "again": "Do it again",
+  "back": "Back to the unit",
+  "great": [
+   "¡Muy bien!",
+   "¡Perfecto!",
+   "¡Correcto!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Correct answer:",
+  "almost": "Almost! Watch the accents:",
+  "done": "Unit complete!",
+  "lost": "You ran out of hearts",
+  "lostP": "No problem: every mistake is a word you now know a little better.",
+  "xp": "Total XP",
+  "acc": "Accuracy",
+  "time": "Time",
+  "ex": "{n} exercises",
+  "min": "≈ 8 minutes",
+  "hearts": "hearts",
+  "best": "Your best result",
+  "tap": "Tap the words in order",
+  "type": "Type here…",
+  "perfect": "Not a single mistake! ¡Increíble!",
+  "good": "Great job!",
+  "ok": "Well done! Do the unit again to improve your accuracy.",
+  "sound": "Sound",
+  "listen": "Listen",
+  "meaning": "Meaning:",
+  "yes": "True",
+  "no": "False",
+  "score": "Score",
+  "level": "Your level"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Match the pairs",
+   "pairs": [
+    [
+     "rosso",
+     "red"
+    ],
+    [
+     "verde",
+     "green"
+    ],
+    [
+     "nero",
+     "black"
+    ],
+    [
+     "giallo",
+     "yellow"
+    ],
+    [
+     "grigio",
+     "grey"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "prompt": "Match the pairs",
+   "pairs": [
+    [
+     "la sciarpa",
+     "scarf"
+    ],
+    [
+     "il cappotto",
+     "coat"
+    ],
+    [
+     "la gonna",
+     "skirt"
+    ],
+    [
+     "le scarpe",
+     "shoes"
+    ],
+    [
+     "la camicia",
+     "shirt"
+    ]
+   ]
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Quanto",
+   "after": "questa sciarpa?",
+   "options": [
+    "costa",
+    "costano",
+    "costi"
+   ],
+   "answer": 0,
+   "es": "How much is this scarf?"
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Quanto",
+   "after": "queste scarpe?",
+   "options": [
+    "costano",
+    "costa",
+    "costate"
+   ],
+   "answer": 0,
+   "es": "How much are these shoes?"
+  },
+  {
+   "type": "choice",
+   "prompt": "What does it mean?",
+   "word": "duecento",
+   "options": [
+    "200",
+    "2000",
+    "12"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "prompt": "What does it mean?",
+   "word": "mille",
+   "options": [
+    "1000",
+    "100",
+    "1 000 000"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "How do you say it?",
+   "word": "120 euros",
+   "options": [
+    "centoventi euro",
+    "cento e venti euro",
+    "dodicento euro"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Carlotta compra una sciarpa",
+   "after": ".",
+   "options": [
+    "rossa",
+    "rosso",
+    "rosse"
+   ],
+   "answer": 0,
+   "es": "Carlotta buys a red scarf."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Ho due gonne",
+   "after": ".",
+   "options": [
+    "rosa",
+    "rose",
+    "rosi"
+   ],
+   "answer": 0,
+   "es": "I have two pink skirts.",
+   "why": "rosa, blu, viola never change."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "",
+   "after": "pantaloni sono troppo cari.",
+   "options": [
+    "Questi",
+    "Questo",
+    "Queste"
+   ],
+   "answer": 0,
+   "es": "These trousers are too expensive."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Mi piace",
+   "after": "cappotto, lassù.",
+   "options": [
+    "quel",
+    "quello",
+    "quella"
+   ],
+   "answer": 0,
+   "es": "I like that coat, up there.",
+   "why": "il cappotto → quel cappotto"
+  },
+  {
+   "type": "reverse",
+   "prompt": "How do you say it?",
+   "word": "Can I try it on?",
+   "options": [
+    "Posso provare?",
+    "Posso pagare?",
+    "Posso cercare?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "prompt": "What does it mean?",
+   "word": "È troppo caro.",
+   "options": [
+    "It’s too expensive.",
+    "It’s very cheap.",
+    "It’s too big."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "prompt": "Translate",
+   "es": "I’m paying by card.",
+   "answer": [
+    "Pago",
+    "con",
+    "la",
+    "carta"
+   ],
+   "extra": [
+    "contanti",
+    "costa"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Choose the right answer",
+   "question": "Quanto costa la sciarpa di seta?",
+   "es": "How much is the silk scarf?",
+   "options": [
+    "Centoventi euro.",
+    "Quarantacinque euro.",
+    "Cento euro."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "True or false?",
+   "statement": "Carlotta compra la sciarpa rossa di lana.",
+   "answer": true,
+   "why": "«Prendo questa rossa»: the silk one is too expensive."
+  },
+  {
+   "type": "tf",
+   "prompt": "True or false?",
+   "statement": "Carlotta paga in contanti.",
+   "answer": false,
+   "why": "«Con la carta, grazie»."
+  },
+  {
+   "type": "write",
+   "prompt": "Write it",
+   "es": "How much is it?",
+   "answers": [
+    "Quanto costa?",
+    "Quanto costa"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Write it",
+   "es": "a black coat",
+   "answers": [
+    "un cappotto nero"
+   ]
+  }
+ ],
+ "keyboard": [
+  "à",
+  "è",
+  "é",
+  "ì",
+  "ò",
+  "ù"
+ ]
+}

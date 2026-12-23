@@ -1,0 +1,271 @@
+{
+ "title": "Sasha travaille dans un bureau",
+ "subtitle": "Профессии, глаголы на -er, ne … pas, вопросы, числа и возраст.",
+ "speak": "fr-FR",
+ "hero": "learn/img/l-novels-la-voix-cover-jpg.webp",
+ "hearts": 5,
+ "ui": {
+  "start": "Начать",
+  "check": "Проверить",
+  "next": "Дальше",
+  "skip": "Не знаю",
+  "retry": "Попробовать ещё раз",
+  "again": "Пройти ещё раз",
+  "back": "Вернуться к уроку",
+  "great": [
+   "¡Muy bien! Отлично!",
+   "¡Perfecto!",
+   "¡Correcto! Верно!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Правильный ответ:",
+  "almost": "Почти! Обратите внимание на ударения:",
+  "done": "Урок пройден!",
+  "lost": "Сердечки закончились",
+  "lostP": "Ничего страшного: каждая ошибка — это слово, которое вы теперь знаете чуть лучше.",
+  "xp": "Всего XP",
+  "acc": "Точность",
+  "time": "Время",
+  "ex": "{n} упражнений",
+  "min": "≈ 7 минут",
+  "hearts": "сердечек",
+  "best": "Ваш лучший результат",
+  "tap": "Нажимайте на слова по порядку",
+  "type": "Пишите здесь…",
+  "perfect": "Ни одной ошибки! ¡Increíble!",
+  "good": "Отличная работа!",
+  "ok": "Хорошо! Пройдите урок ещё раз, чтобы улучшить точность.",
+  "sound": "Звук",
+  "listen": "Слушать",
+  "meaning": "Значение:",
+  "yes": "Верно",
+  "no": "Неверно",
+  "score": "Баллы",
+  "level": "Ваш уровень"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Соедините пары",
+   "pairs": [
+    [
+     "travailler",
+     "работать"
+    ],
+    [
+     "habiter",
+     "жить"
+    ],
+    [
+     "parler",
+     "говорить"
+    ],
+    [
+     "aimer",
+     "любить"
+    ],
+    [
+     "écouter",
+     "слушать"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "Qu’est-ce que tu fais dans la vie ?",
+   "options": [
+    "Чем ты занимаешься?",
+    "Где ты живёшь?",
+    "Сколько тебе лет?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Sasha",
+   "after": "dans un bureau.",
+   "options": [
+    "travaille",
+    "travailles",
+    "travaillent"
+   ],
+   "answer": 0,
+   "es": "Саша работает в офисе."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Je",
+   "after": "français.",
+   "options": [
+    "parle",
+    "parlons",
+    "parlez"
+   ],
+   "answer": 0,
+   "es": "Я говорю по-французски."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Nous",
+   "after": "à Sinea.",
+   "options": [
+    "habitons",
+    "habitez",
+    "habitent"
+   ],
+   "answer": 0,
+   "es": "Мы живём в Синее."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Vous",
+   "after": "anglais ?",
+   "options": [
+    "parlez",
+    "parlons",
+    "parles"
+   ],
+   "answer": 0,
+   "es": "Вы говорите по-английски?"
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Oxana ne travaille",
+   "after": "le samedi.",
+   "options": [
+    "pas",
+    "non",
+    "ne"
+   ],
+   "answer": 0,
+   "es": "Оксана не работает по субботам."
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "Я не работаю.",
+   "options": [
+    "Je ne travaille pas.",
+    "Je travaille ne pas.",
+    "Je pas travaille."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "Я служащая (женщина).",
+   "options": [
+    "Je suis employée.",
+    "Je suis une employée.",
+    "J’ai employée."
+   ],
+   "answer": 0,
+   "why": "После être артикль перед профессией не нужен."
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите",
+   "es": "Ты говоришь по-английски?",
+   "answer": [
+    "Est-ce",
+    "que",
+    "tu",
+    "parles",
+    "anglais?"
+   ],
+   "extra": [
+    "qu’est-ce",
+    "parle"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Выберите правильный ответ",
+   "question": "Où travaille Sasha ?",
+   "es": "Где работает Саша?",
+   "options": [
+    "Dans un bureau.",
+    "Dans un parc.",
+    "Dans une école."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "soixante-dix",
+   "options": [
+    "семьдесят",
+    "шестьдесят",
+    "восемьдесят"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "J’",
+   "after": "trente ans.",
+   "options": [
+    "ai",
+    "suis",
+    "as"
+   ],
+   "answer": 0,
+   "es": "Мне тридцать лет.",
+   "why": "Возраст — с avoir."
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "Sasha vit seule et elle est fatiguée.",
+   "answer": true,
+   "why": "«Sasha vit seule… elle est fatiguée» — начало романа."
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "Я говорю по-французски.",
+   "answers": [
+    "Je parle français"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "Сколько тебе лет?",
+   "answers": [
+    "Tu as quel âge ?",
+    "Tu as quel âge",
+    "Quel âge as-tu ?",
+    "Quel âge as-tu"
+   ]
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "Les terminaisons «-es» et «-ent» de «parler» se prononcent.",
+   "answer": false,
+   "why": "Они не произносятся: parle, parles, parlent звучат одинаково."
+  }
+ ],
+ "keyboard": [
+  "é",
+  "è",
+  "ê",
+  "à",
+  "ç",
+  "ù",
+  "î",
+  "ô",
+  "’"
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "title": "Oi! Meu nome é Luiz",
+ "subtitle": "Приветствия, знакомство, местоимения и глагол SER (бразильский вариант).",
+ "speak": "pt-BR",
+ "hero": "learn/img/l-novels-do-outro-lado-do-mundo-cover-jpg.webp",
+ "hearts": 5,
+ "ui": {
+  "start": "Начать",
+  "check": "Проверить",
+  "next": "Дальше",
+  "skip": "Не знаю",
+  "retry": "Попробовать ещё раз",
+  "again": "Пройти ещё раз",
+  "back": "Вернуться к уроку",
+  "great": [
+   "¡Muy bien! Отлично!",
+   "¡Perfecto!",
+   "¡Correcto! Верно!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Правильный ответ:",
+  "almost": "Почти! Обратите внимание на ударения:",
+  "done": "Урок пройден!",
+  "lost": "Сердечки закончились",
+  "lostP": "Ничего страшного: каждая ошибка — это слово, которое вы теперь знаете чуть лучше.",
+  "xp": "Всего XP",
+  "acc": "Точность",
+  "time": "Время",
+  "ex": "{n} упражнений",
+  "min": "≈ 7 минут",
+  "hearts": "сердечек",
+  "best": "Ваш лучший результат",
+  "tap": "Нажимайте на слова по порядку",
+  "type": "Пишите здесь…",
+  "perfect": "Ни одной ошибки! ¡Increíble!",
+  "good": "Отличная работа!",
+  "ok": "Хорошо! Пройдите урок ещё раз, чтобы улучшить точность.",
+  "sound": "Звук",
+  "listen": "Слушать",
+  "meaning": "Значение:",
+  "yes": "Верно",
+  "no": "Неверно",
+  "score": "Баллы",
+  "level": "Ваш уровень"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Соедините пары",
+   "pairs": [
+    [
+     "oi",
+     "привет"
+    ],
+    [
+     "tchau",
+     "пока"
+    ],
+    [
+     "sim",
+     "да"
+    ],
+    [
+     "não",
+     "нет"
+    ],
+    [
+     "de nada",
+     "не за что"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "Bom dia",
+   "options": [
+    "Доброе утро",
+    "Спокойной ночи",
+    "До завтра"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "Меня зовут Луис.",
+   "options": [
+    "Meu nome é Luiz.",
+    "Seu nome é Luiz.",
+    "Eu é Luiz."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Eu",
+   "after": "Natalia.",
+   "options": [
+    "sou",
+    "é",
+    "são"
+   ],
+   "answer": 0,
+   "es": "Я Наталья."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Luiz",
+   "after": "brasileiro.",
+   "options": [
+    "é",
+    "sou",
+    "somos"
+   ],
+   "answer": 0,
+   "es": "Луис — бразилец."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Nós",
+   "after": "amigos.",
+   "options": [
+    "somos",
+    "são",
+    "sou"
+   ],
+   "answer": 0,
+   "es": "Мы друзья."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Natalia é",
+   "after": ".",
+   "options": [
+    "russa",
+    "russo",
+    "russos"
+   ],
+   "answer": 0,
+   "es": "Наталья — русская."
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "De onde você é?",
+   "options": [
+    "Откуда ты?",
+    "Как тебя зовут?",
+    "Как дела?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите",
+   "es": "Я из Бразилии.",
+   "answer": [
+    "Eu",
+    "sou",
+    "do",
+    "Brasil"
+   ],
+   "extra": [
+    "da",
+    "é"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Выберите правильный ответ",
+   "question": "De onde é Natalia?",
+   "es": "Откуда Наталья?",
+   "options": [
+    "Ela é da Rússia.",
+    "Ela é do Brasil.",
+    "Eu sou da Rússia."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "Obrigada!",
+   "options": [
+    "Спасибо! (говорит женщина)",
+    "Спасибо! (говорит мужчина)",
+    "Не за что!"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "Luiz e Natalia têm 20 anos.",
+   "answer": true,
+   "why": "«Luiz tem 20 anos… Ela também tem 20 anos» — так начинается роман."
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите",
+   "es": "Как тебя зовут?",
+   "answer": [
+    "Qual",
+    "é",
+    "o",
+    "seu",
+    "nome?"
+   ],
+   "extra": [
+    "meu",
+    "sou"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "Спасибо (говорит мужчина)",
+   "answers": [
+    "obrigado"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "Я русская.",
+   "answers": [
+    "Sou russa",
+    "Eu sou russa"
+   ]
+  }
+ ],
+ "keyboard": [
+  "á",
+  "â",
+  "ã",
+  "à",
+  "ç",
+  "é",
+  "ê",
+  "í",
+  "ó",
+  "ô",
+  "õ",
+  "ú"
+ ]
+}

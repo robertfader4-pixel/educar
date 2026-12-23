@@ -1,0 +1,289 @@
+{
+ "title": "Andiamo a Venezia!",
+ "subtitle": "A, in, da; транспорт; как спросить дорогу; город.",
+ "speak": "it-IT",
+ "hero": "learn/img/l-novels-maschera-di-venezia-cover-jpg.webp",
+ "hearts": 5,
+ "ui": {
+  "start": "Начать",
+  "check": "Проверить",
+  "next": "Дальше",
+  "skip": "Не знаю",
+  "retry": "Попробовать ещё раз",
+  "again": "Пройти ещё раз",
+  "back": "Вернуться к уроку",
+  "great": [
+   "¡Muy bien! Отлично!",
+   "¡Perfecto!",
+   "¡Correcto! Верно!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Правильный ответ:",
+  "almost": "Почти! Обратите внимание на ударения:",
+  "done": "Урок пройден!",
+  "lost": "Сердечки закончились",
+  "lostP": "Ничего страшного: каждая ошибка — это слово, которое вы теперь знаете чуть лучше.",
+  "xp": "Всего XP",
+  "acc": "Точность",
+  "time": "Время",
+  "ex": "{n} упражнений",
+  "min": "≈ 8 минут",
+  "hearts": "сердечек",
+  "best": "Ваш лучший результат",
+  "tap": "Нажимайте на слова по порядку",
+  "type": "Пишите здесь…",
+  "perfect": "Ни одной ошибки! ¡Increíble!",
+  "good": "Отличная работа!",
+  "ok": "Хорошо! Пройдите урок ещё раз, чтобы улучшить точность.",
+  "sound": "Звук",
+  "listen": "Слушать",
+  "meaning": "Значение:",
+  "yes": "Верно",
+  "no": "Неверно",
+  "score": "Баллы",
+  "level": "Ваш уровень"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Соедините пары",
+   "pairs": [
+    [
+     "il ponte",
+     "мост"
+    ],
+    [
+     "la piazza",
+     "площадь"
+    ],
+    [
+     "il biglietto",
+     "билет"
+    ],
+    [
+     "la chiesa",
+     "церковь"
+    ],
+    [
+     "il negozio",
+     "магазин"
+    ]
+   ]
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Domani andiamo",
+   "after": "Venezia.",
+   "options": [
+    "a",
+    "in",
+    "da"
+   ],
+   "answer": 0,
+   "es": "Завтра мы едем в Венецию.",
+   "why": "Город → a."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Natalia vuole andare",
+   "after": "Italia.",
+   "options": [
+    "in",
+    "a",
+    "al"
+   ],
+   "answer": 0,
+   "es": "Наталья хочет поехать в Италию.",
+   "why": "Страна → in."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Roberto va",
+   "after": "stazione.",
+   "options": [
+    "alla",
+    "a",
+    "in la"
+   ],
+   "answer": 0,
+   "es": "Роберто идёт на вокзал.",
+   "why": "a + la = alla"
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Stasera vado",
+   "after": "Natalia.",
+   "options": [
+    "da",
+    "a",
+    "in"
+   ],
+   "answer": 0,
+   "es": "Сегодня вечером я иду к Наталье.",
+   "why": "К человеку → da."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Arriviamo a San Marco",
+   "after": ".",
+   "options": [
+    "a piedi",
+    "in piedi",
+    "con i piedi"
+   ],
+   "answer": 0,
+   "es": "Мы приходим на Сан-Марко пешком."
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "in vaporetto",
+   "options": [
+    "на водном трамвайчике",
+    "на самолёте",
+    "пешком"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "Giri a sinistra.",
+   "options": [
+    "Поверните налево.",
+    "Поверните направо.",
+    "Идите прямо."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "Простите, где вокзал?",
+   "options": [
+    "Scusi, dov’è la stazione?",
+    "Scusi, come è la stazione?",
+    "Scusi, quando è la stazione?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Quanto ci vuole? —",
+   "after": "dieci minuti.",
+   "options": [
+    "Ci vogliono",
+    "Ci vuole",
+    "C’è"
+   ],
+   "answer": 0,
+   "es": "Сколько нужно времени? — Десять минут.",
+   "why": "Несколько минут → ci vogliono."
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "Это далеко?",
+   "options": [
+    "È lontano?",
+    "È vicino?",
+    "È dritto?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите",
+   "es": "Перейдите мост и поверните направо.",
+   "answer": [
+    "Attraversi",
+    "il",
+    "ponte",
+    "e",
+    "giri",
+    "a",
+    "destra"
+   ],
+   "extra": [
+    "sinistra",
+    "in"
+   ]
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите",
+   "es": "Мы возвращаемся домой на поезде.",
+   "answer": [
+    "Torniamo",
+    "a",
+    "casa",
+    "in",
+    "treno"
+   ],
+   "extra": [
+    "da",
+    "al"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Выберите правильный ответ",
+   "question": "Come vogliono arrivare a San Marco Roberto e Natalia?",
+   "es": "Как Роберто и Наталья хотят добраться до Сан-Марко?",
+   "options": [
+    "A piedi.",
+    "In gondola.",
+    "In vaporetto."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "Per arrivare a San Marco a piedi ci vogliono trenta minuti.",
+   "answer": true,
+   "why": "«Ci vogliono trenta minuti»."
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "A Venezia ci sono molte macchine.",
+   "answer": false,
+   "why": "В Венеции только лодки и ноги!"
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "пешком",
+   "answers": [
+    "a piedi"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "Я иду в бар.",
+   "answers": [
+    "Vado al bar",
+    "Vado al bar.",
+    "Io vado al bar",
+    "Io vado al bar."
+   ]
+  }
+ ],
+ "keyboard": [
+  "à",
+  "è",
+  "é",
+  "ì",
+  "ò",
+  "ù"
+ ]
+}

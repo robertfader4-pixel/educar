@@ -1,0 +1,314 @@
+{
+ "title": "Domani nevicherà",
+ "subtitle": "Будущее время, погода, месяцы и даты. Повторение A1.",
+ "speak": "it-IT",
+ "hero": "learn/img/l-novels-la-nevicata-rosa-cover-jpg.webp",
+ "hearts": 5,
+ "ui": {
+  "start": "Начать",
+  "check": "Проверить",
+  "next": "Дальше",
+  "skip": "Не знаю",
+  "retry": "Попробовать ещё раз",
+  "again": "Пройти ещё раз",
+  "back": "Вернуться к уроку",
+  "great": [
+   "¡Muy bien! Отлично!",
+   "¡Perfecto!",
+   "¡Correcto! Верно!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Правильный ответ:",
+  "almost": "Почти! Обратите внимание на ударения:",
+  "done": "Урок пройден!",
+  "lost": "Сердечки закончились",
+  "lostP": "Ничего страшного: каждая ошибка — это слово, которое вы теперь знаете чуть лучше.",
+  "xp": "Всего XP",
+  "acc": "Точность",
+  "time": "Время",
+  "ex": "{n} упражнений",
+  "min": "≈ 8 минут",
+  "hearts": "сердечек",
+  "best": "Ваш лучший результат",
+  "tap": "Нажимайте на слова по порядку",
+  "type": "Пишите здесь…",
+  "perfect": "Ни одной ошибки! ¡Increíble!",
+  "good": "Отличная работа!",
+  "ok": "Хорошо! Пройдите урок ещё раз, чтобы улучшить точность.",
+  "sound": "Звук",
+  "listen": "Слушать",
+  "meaning": "Значение:",
+  "yes": "Верно",
+  "no": "Неверно",
+  "score": "Баллы",
+  "level": "Ваш уровень"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Соедините пары",
+   "pairs": [
+    [
+     "piove",
+     "идёт дождь"
+    ],
+    [
+     "nevica",
+     "идёт снег"
+    ],
+    [
+     "fa caldo",
+     "жарко"
+    ],
+    [
+     "fa freddo",
+     "холодно"
+    ],
+    [
+     "c’è il sole",
+     "солнечно"
+    ]
+   ]
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Domani io",
+   "after": "con Lorenzo.",
+   "options": [
+    "parlerò",
+    "parlero",
+    "parlerà"
+   ],
+   "answer": 0,
+   "es": "Завтра я поговорю с Лоренцо."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Noi",
+   "after": "l’autobus alle dieci.",
+   "options": [
+    "prenderemo",
+    "prendremo",
+    "prenderete"
+   ],
+   "answer": 0,
+   "es": "Мы сядем на автобус в десять."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Sabato",
+   "after": "a Fiesole.",
+   "options": [
+    "andremo",
+    "anderemo",
+    "andaremo"
+   ],
+   "answer": 0,
+   "es": "В субботу мы поедем во Фьезоле.",
+   "why": "andare → andr-"
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Carlotta",
+   "after": "una festa.",
+   "options": [
+    "farà",
+    "farò",
+    "fara"
+   ],
+   "answer": 0,
+   "es": "Карлотта устроит праздник."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "",
+   "after": "alla festa, Lorenzo?",
+   "options": [
+    "Verrai",
+    "Venirai",
+    "Verrà"
+   ],
+   "answer": 0,
+   "es": "Ты придёшь на праздник, Лоренцо?",
+   "why": "venire → verr-"
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Domani",
+   "after": "il mio compleanno.",
+   "options": [
+    "sarà",
+    "essera",
+    "sarò"
+   ],
+   "answer": 0,
+   "es": "Завтра будет мой день рождения."
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "Che tempo farà domani?",
+   "options": [
+    "Какая погода будет завтра?",
+    "Который час будет завтра?",
+    "Что ты будешь делать завтра?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "первого мая",
+   "options": [
+    "il primo maggio",
+    "il uno maggio",
+    "al primo maggio"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "Сегодня третье марта.",
+   "options": [
+    "Oggi è il 3 marzo.",
+    "Oggi è il terzo marzo.",
+    "Oggi è 3 di marzo."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "prompt": "Соедините пары",
+   "pairs": [
+    [
+     "gennaio",
+     "январь"
+    ],
+    [
+     "aprile",
+     "апрель"
+    ],
+    [
+     "luglio",
+     "июль"
+    ],
+    [
+     "settembre",
+     "сентябрь"
+    ],
+    [
+     "dicembre",
+     "декабрь"
+    ]
+   ]
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Domani io ti",
+   "after": "alla stazione.",
+   "options": [
+    "cercherò",
+    "cercerò",
+    "cercarò"
+   ],
+   "answer": 0,
+   "es": "Завтра я буду искать тебя на вокзале.",
+   "why": "-care → -cherò"
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите",
+   "es": "Завтра над Флоренцией пойдёт снег.",
+   "answer": [
+    "Domani",
+    "nevicherà",
+    "su",
+    "Firenze"
+   ],
+   "extra": [
+    "nevica",
+    "piove"
+   ]
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите",
+   "es": "На следующей неделе мы поедем в Рим.",
+   "answer": [
+    "La",
+    "settimana",
+    "prossima",
+    "andremo",
+    "a",
+    "Roma"
+   ],
+   "extra": [
+    "in",
+    "andiamo"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Выберите правильный ответ",
+   "question": "Quando è il compleanno di Carlotta?",
+   "es": "Когда день рождения Карлотты?",
+   "options": [
+    "Il primo febbraio.",
+    "Il 20 gennaio.",
+    "Domani."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "Domani ci sarà il sole, ma stanotte nevicherà.",
+   "answer": true,
+   "why": "Лоренцо говорит, что будет солнце; а по телевизору предупреждают о снеге ночью."
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "La neve su Firenze sarà bianca.",
+   "answer": false,
+   "why": "«La neve sarà… rosa»."
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "Я приду.",
+   "answers": [
+    "Verrò",
+    "Verrò.",
+    "Io verrò",
+    "Io verrò."
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "Холодно.",
+   "answers": [
+    "Fa freddo",
+    "Fa freddo."
+   ]
+  }
+ ],
+ "keyboard": [
+  "à",
+  "è",
+  "é",
+  "ì",
+  "ò",
+  "ù"
+ ]
+}

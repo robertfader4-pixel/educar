@@ -1,0 +1,291 @@
+{
+ "title": "Co se stalo na Karlštejně?",
+ "subtitle": "El pasado (1): la forma en -l, byl jsem, el orden de las palabras, formas irregulares.",
+ "speak": "cs-CZ",
+ "hero": "learn/img/l-novels-predtucha-cover-jpg.webp",
+ "hearts": 5,
+ "ui": {
+  "start": "Empezar",
+  "check": "Comprobar",
+  "next": "Continuar",
+  "skip": "No lo sé",
+  "retry": "Intentar de nuevo",
+  "again": "Repetir",
+  "back": "Volver a la unidad",
+  "great": [
+   "¡Muy bien!",
+   "¡Perfecto!",
+   "¡Correcto!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Respuesta correcta:",
+  "almost": "¡Casi! Fíjate en los acentos:",
+  "done": "¡Unidad completada!",
+  "lost": "Te quedaste sin corazones",
+  "lostP": "No pasa nada: cada error es una palabra que ahora conoces un poco mejor.",
+  "xp": "XP total",
+  "acc": "Precisión",
+  "time": "Tiempo",
+  "ex": "{n} ejercicios",
+  "min": "≈ 7 minutos",
+  "hearts": "corazones",
+  "best": "Tu mejor resultado",
+  "tap": "Toca las palabras en orden",
+  "type": "Escribe aquí…",
+  "perfect": "¡Sin un solo error! ¡Increíble!",
+  "good": "¡Muy buen trabajo!",
+  "ok": "¡Bien hecho! Repite la unidad para mejorar tu precisión.",
+  "sound": "Sonido",
+  "listen": "Escuchar",
+  "meaning": "Significa:",
+  "yes": "Verdadero",
+  "no": "Falso",
+  "score": "Puntuación",
+  "level": "Tu nivel"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Une las parejas",
+   "pairs": [
+    [
+     "šel",
+     "fue (a pie)"
+    ],
+    [
+     "jel",
+     "fue (en vehículo)"
+    ],
+    [
+     "řekl",
+     "dijo"
+    ],
+    [
+     "mohl",
+     "pudo"
+    ],
+    [
+     "viděl",
+     "vio"
+    ]
+   ]
+  },
+  {
+   "type": "fill",
+   "prompt": "Completa con la palabra que falta",
+   "before": "Luis",
+   "after": "celou noc na motocyklu.",
+   "options": [
+    "jel",
+    "šel",
+    "jet"
+   ],
+   "answer": 0,
+   "es": "Luis viajó toda la noche en moto.",
+   "why": "En moto: jet → jel."
+  },
+  {
+   "type": "fill",
+   "prompt": "Completa con la palabra que falta",
+   "before": "Jana a Lucie",
+   "after": "na Karlštejně.",
+   "options": [
+    "zůstaly",
+    "zůstali",
+    "zůstalo"
+   ],
+   "answer": 0,
+   "es": "Jana y Lucie se quedaron en Karlštejn.",
+   "why": "Dos mujeres → -ly."
+  },
+  {
+   "type": "fill",
+   "prompt": "Completa con la palabra que falta",
+   "before": "Luisi, kde",
+   "after": "byl včera?",
+   "options": [
+    "jsi",
+    "jsem",
+    "jsme"
+   ],
+   "answer": 0,
+   "es": "Luis, ¿dónde estuviste ayer?"
+  },
+  {
+   "type": "fill",
+   "prompt": "Completa con la palabra que falta",
+   "before": "Včera",
+   "after": "doma.",
+   "options": [
+    "jsem byl",
+    "byl jsem",
+    "jsem být"
+   ],
+   "answer": 0,
+   "es": "Ayer estuve en casa.",
+   "why": "«Jsem» va en segunda posición, justo después de «včera»."
+  },
+  {
+   "type": "fill",
+   "prompt": "Completa con la palabra que falta",
+   "before": "„Já",
+   "after": "na Karlštejně,“ říká Robert.",
+   "options": [
+    "jsem nebyl",
+    "nebyl jsem",
+    "nejsem byl"
+   ],
+   "answer": 0,
+   "es": "«Yo no estuve en Karlštejn», dice Robert.",
+   "why": "Ne- va con la forma en -l; jsem queda segundo, después de «já»."
+  },
+  {
+   "type": "fill",
+   "prompt": "Completa con la palabra que falta",
+   "before": "Jana",
+   "after": "oslepit kamery na dvě minuty.",
+   "options": [
+    "mohla",
+    "mohli",
+    "moctla"
+   ],
+   "answer": 0,
+   "es": "Jana pudo cegar las cámaras durante dos minutos.",
+   "why": "Moct → mohl, mohla."
+  },
+  {
+   "type": "fill",
+   "prompt": "Completa con la palabra que falta",
+   "before": "Byl jsem v Praze",
+   "after": "",
+   "options": [
+    "před rokem",
+    "před roku",
+    "za rok"
+   ],
+   "answer": 0,
+   "es": "Estuve en Praga hace un año."
+  },
+  {
+   "type": "choice",
+   "prompt": "¿Qué significa?",
+   "word": "Dokázali jsme to!",
+   "options": [
+    "¡Lo logramos!",
+    "¡Lo demostraremos!",
+    "No pudimos hacerlo."
+   ],
+   "answer": 0,
+   "why": "Jana lo susurra después de la batalla (capítulo 3)."
+  },
+  {
+   "type": "reverse",
+   "prompt": "¿Cómo se dice?",
+   "word": "Vimos el dron.",
+   "options": [
+    "Viděli jsme dron.",
+    "Viděl jsme dron.",
+    "Jsme viděli dron."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "prompt": "Traduce",
+   "es": "Estuvimos en Karlštejn.",
+   "answer": [
+    "Byli",
+    "jsme",
+    "na",
+    "Karlštejně."
+   ],
+   "extra": [
+    "jsou",
+    "byl"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Elige la respuesta correcta",
+   "question": "Kolik dobrovolníků našli Luis, Jana a Lucie za tři dny?",
+   "es": "¿Cuántos voluntarios encontraron Luis, Jana y Lucie en tres días?",
+   "options": [
+    "Sedmnáct.",
+    "Sedm.",
+    "Dvacet."
+   ],
+   "answer": 0,
+   "why": "«Během tří dnů se jim podařilo shromáždit sedmnáct mužů a žen.»"
+  },
+  {
+   "type": "story",
+   "prompt": "Elige la respuesta correcta",
+   "question": "Kde byli lidé z Utopie, když přijel Luis?",
+   "es": "¿Dónde estaba la gente de Utopía cuando llegó Luis?",
+   "options": [
+    "V lese.",
+    "Na Karlštejně.",
+    "V Praze."
+   ],
+   "answer": 0,
+   "why": "Robert los sacó al bosque por un viejo túnel (capítulo 4)."
+  },
+  {
+   "type": "tf",
+   "prompt": "¿Verdadero o falso?",
+   "statement": "Jana a Lucie jely s Luisem za Robertem.",
+   "answer": false,
+   "why": "No, se quedaron en Karlštejn para vigilar el castillo."
+  },
+  {
+   "type": "tf",
+   "prompt": "¿Verdadero o falso?",
+   "statement": "Když Luis přijel, Naše utopie hořela.",
+   "answer": true,
+   "why": "Sí: «Hořela Naše utopie.» La torre principal ya no estaba."
+  },
+  {
+   "type": "write",
+   "prompt": "Escríbelo",
+   "es": "Estuve en casa. (habla un hombre)",
+   "answers": [
+    "Byl jsem doma.",
+    "Byl jsem doma",
+    "Já jsem byl doma.",
+    "Já jsem byl doma",
+    "Doma jsem byl.",
+    "Doma jsem byl"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Escríbelo",
+   "es": "¿Dónde estuviste? (a un hombre)",
+   "answers": [
+    "Kde jsi byl?",
+    "Kde jsi byl",
+    "Kdes byl?",
+    "Kdes byl",
+    "Kde jsi ty byl?"
+   ]
+  }
+ ],
+ "keyboard": [
+  "á",
+  "č",
+  "ď",
+  "é",
+  "ě",
+  "í",
+  "ň",
+  "ó",
+  "ř",
+  "š",
+  "ť",
+  "ú",
+  "ů",
+  "ý",
+  "ž"
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "title": "Zdravo! Moje ime jest Kennet",
+ "subtitle": "Приветствия, знакомство, местоимения и глагол BYTI.",
+ "speak": "cs-CZ",
+ "hero": "learn/img/l-novels-predcutje-cover-jpg.webp",
+ "hearts": 5,
+ "ui": {
+  "start": "Начать",
+  "check": "Проверить",
+  "next": "Дальше",
+  "skip": "Не знаю",
+  "retry": "Попробовать ещё раз",
+  "again": "Пройти ещё раз",
+  "back": "Вернуться к уроку",
+  "great": [
+   "¡Muy bien! Отлично!",
+   "¡Perfecto!",
+   "¡Correcto! Верно!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Правильный ответ:",
+  "almost": "Почти! Обратите внимание на ударения:",
+  "done": "Урок пройден!",
+  "lost": "Сердечки закончились",
+  "lostP": "Ничего страшного: каждая ошибка — это слово, которое вы теперь знаете чуть лучше.",
+  "xp": "Всего XP",
+  "acc": "Точность",
+  "time": "Время",
+  "ex": "{n} упражнений",
+  "min": "≈ 7 минут",
+  "hearts": "сердечек",
+  "best": "Ваш лучший результат",
+  "tap": "Нажимайте на слова по порядку",
+  "type": "Пишите здесь…",
+  "perfect": "Ни одной ошибки! ¡Increíble!",
+  "good": "Отличная работа!",
+  "ok": "Хорошо! Пройдите урок ещё раз, чтобы улучшить точность.",
+  "sound": "Звук",
+  "listen": "Слушать",
+  "meaning": "Значение:",
+  "yes": "Верно",
+  "no": "Неверно",
+  "score": "Баллы",
+  "level": "Ваш уровень"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Соедините пары",
+   "pairs": [
+    [
+     "zdravo",
+     "привет"
+    ],
+    [
+     "hvala",
+     "спасибо"
+    ],
+    [
+     "da",
+     "да"
+    ],
+    [
+     "ne",
+     "нет"
+    ],
+    [
+     "dobru noć",
+     "спокойной ночи"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "Dobro jutro",
+   "options": [
+    "Доброе утро",
+    "Спокойной ночи",
+    "До свидания"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "Меня зовут Кеннет.",
+   "options": [
+    "Moje ime jest Kennet.",
+    "Tvoje ime jest Kennet.",
+    "Ja jesi Kennet."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Ja",
+   "after": "Robert.",
+   "options": [
+    "jesm",
+    "jesi",
+    "sut"
+   ],
+   "answer": 0,
+   "es": "Я Роберт."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Odkud",
+   "after": "ty?",
+   "options": [
+    "jesi",
+    "jesm",
+    "jesmo"
+   ],
+   "answer": 0,
+   "es": "Откуда ты?"
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "My",
+   "after": "prijatelji.",
+   "options": [
+    "jesmo",
+    "jeste",
+    "sut"
+   ],
+   "answer": 0,
+   "es": "Мы друзья."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Oni",
+   "after": "v utopiji.",
+   "options": [
+    "sut",
+    "jest",
+    "jesm"
+   ],
+   "answer": 0,
+   "es": "Они в утопии."
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "Kako jesi?",
+   "options": [
+    "Как ты?",
+    "Как тебя зовут?",
+    "Откуда ты?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите",
+   "es": "Я из России.",
+   "answer": [
+    "Jesm",
+    "iz",
+    "Rusije"
+   ],
+   "extra": [
+    "jesi",
+    "v"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Выберите правильный ответ",
+   "question": "Kako se zove prijatelj Roberta?",
+   "es": "Как зовут друга Роберта?",
+   "options": [
+    "Kennet.",
+    "Robert.",
+    "Moskva."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "они",
+   "options": [
+    "oni",
+    "my",
+    "vy"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "Robert byl dva lěta v bunkeru.",
+   "answer": true,
+   "why": "«Dva lěta pod zemjeju» — два года под землёй."
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "Dobrodošli!",
+   "options": [
+    "Добро пожаловать!",
+    "Спасибо!",
+    "До свидания!"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "спасибо",
+   "answers": [
+    "hvala"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "Я Роберт.",
+   "answers": [
+    "Ja jesm Robert",
+    "Jesm Robert"
+   ]
+  }
+ ],
+ "keyboard": [
+  "č",
+  "š",
+  "ž",
+  "ě",
+  "ć",
+  "đ",
+  "ń",
+  "ľ",
+  "ų",
+  "å"
+ ]
+}

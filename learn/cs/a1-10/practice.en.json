@@ -1,0 +1,279 @@
+{
+ "title": "Zítra bude pršet",
+ "subtitle": "The future, weather, months and dates. A1 review.",
+ "speak": "cs-CZ",
+ "hero": "learn/cs/a1-10/image.jpg",
+ "hearts": 5,
+ "ui": {
+  "start": "Start",
+  "check": "Check",
+  "next": "Continue",
+  "skip": "I don't know",
+  "retry": "Try again",
+  "again": "Do it again",
+  "back": "Back to the unit",
+  "great": [
+   "¡Muy bien!",
+   "¡Perfecto!",
+   "¡Correcto!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Correct answer:",
+  "almost": "Almost! Watch the accents:",
+  "done": "Unit complete!",
+  "lost": "You ran out of hearts",
+  "lostP": "No problem: every mistake is a word you now know a little better.",
+  "xp": "Total XP",
+  "acc": "Accuracy",
+  "time": "Time",
+  "ex": "{n} exercises",
+  "min": "≈ 7 minutes",
+  "hearts": "hearts",
+  "best": "Your best result",
+  "tap": "Tap the words in order",
+  "type": "Type here…",
+  "perfect": "Not a single mistake! ¡Increíble!",
+  "good": "Great job!",
+  "ok": "Well done! Do the unit again to improve your accuracy.",
+  "sound": "Sound",
+  "listen": "Listen",
+  "meaning": "Meaning:",
+  "yes": "True",
+  "no": "False",
+  "score": "Score",
+  "level": "Your level"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Match the pairs",
+   "pairs": [
+    [
+     "leden",
+     "January"
+    ],
+    [
+     "květen",
+     "May"
+    ],
+    [
+     "září",
+     "September"
+    ],
+    [
+     "listopad",
+     "November"
+    ],
+    [
+     "prosinec",
+     "December"
+    ]
+   ]
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Zítra",
+   "after": "hrát na kytaru.",
+   "options": [
+    "budu",
+    "jsem",
+    "budou"
+   ],
+   "answer": 0,
+   "es": "Tomorrow I’ll play the guitar."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Lucie a Mark",
+   "after": "čekat.",
+   "options": [
+    "budou",
+    "bude",
+    "budu"
+   ],
+   "answer": 0,
+   "es": "Lucie and Mark will wait."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Zítra",
+   "after": "do kina.",
+   "options": [
+    "půjdu",
+    "budu jít",
+    "jdu"
+   ],
+   "answer": 0,
+   "es": "Tomorrow I’ll go to the cinema.",
+   "why": "Jít → půjdu, never budu jít."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "V létě",
+   "after": "k moři.",
+   "options": [
+    "pojedeme",
+    "budeme jet",
+    "jedeme"
+   ],
+   "answer": 0,
+   "es": "In summer we’ll go to the sea."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "V prosinci bude",
+   "after": "",
+   "options": [
+    "sněžit",
+    "sněží",
+    "sníh"
+   ],
+   "answer": 0,
+   "es": "It will snow in December."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Luis je v Praze",
+   "after": "",
+   "options": [
+    "v září",
+    "v zářím",
+    "na září"
+   ],
+   "answer": 0,
+   "es": "Luis is in Prague in September."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "V zimě je",
+   "after": "",
+   "options": [
+    "zima",
+    "zimní",
+    "zimu"
+   ],
+   "answer": 0,
+   "es": "In winter it’s cold."
+  },
+  {
+   "type": "choice",
+   "prompt": "What does it mean?",
+   "word": "Prší.",
+   "options": [
+    "It’s raining.",
+    "It’s snowing.",
+    "The sun is shining."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "prompt": "What does it mean?",
+   "word": "listopad",
+   "options": [
+    "November",
+    "October",
+    "leaf fall"
+   ],
+   "answer": 0,
+   "why": "Leaves fall (padají) in November."
+  },
+  {
+   "type": "reverse",
+   "prompt": "How do you say it?",
+   "word": "It will rain tomorrow.",
+   "options": [
+    "Zítra bude pršet.",
+    "Zítra prší pršet.",
+    "Zítra budu pršet."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "prompt": "Translate",
+   "es": "What will you do tomorrow?",
+   "answer": [
+    "Co",
+    "budeš",
+    "dělat",
+    "zítra?"
+   ],
+   "extra": [
+    "budu",
+    "jsi"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Choose the right answer",
+   "question": "Jaká je nejdůležitější věta v češtině?",
+   "es": "What is the most important sentence in Czech?",
+   "options": [
+    "Miluju tě.",
+    "Dám si kávu.",
+    "Kolik to stojí?"
+   ],
+   "answer": 0,
+   "why": "That’s what Jana says in the last chapter."
+  },
+  {
+   "type": "tf",
+   "prompt": "True or false?",
+   "statement": "Na konci románu sedí Luis a Jana ve stejné kavárně jako první den.",
+   "answer": true,
+   "why": "The same table by the window, the same café."
+  },
+  {
+   "type": "tf",
+   "prompt": "True or false?",
+   "statement": "«Zima» znamená jen «winter».",
+   "answer": false,
+   "why": "Zima means both winter and cold."
+  },
+  {
+   "type": "write",
+   "prompt": "Write it",
+   "es": "I love you.",
+   "answers": [
+    "Miluju tě",
+    "Miluju tě.",
+    "Miluji tě",
+    "Miluji tě."
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Write it",
+   "es": "tomorrow",
+   "answers": [
+    "zítra"
+   ]
+  }
+ ],
+ "keyboard": [
+  "á",
+  "č",
+  "ď",
+  "é",
+  "ě",
+  "í",
+  "ň",
+  "ó",
+  "ř",
+  "š",
+  "ť",
+  "ú",
+  "ů",
+  "ý",
+  "ž"
+ ]
+}

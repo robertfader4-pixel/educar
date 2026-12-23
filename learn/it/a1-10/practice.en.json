@@ -1,0 +1,314 @@
+{
+ "title": "Domani nevicherà",
+ "subtitle": "The future tense, weather, months and dates. A1 review.",
+ "speak": "it-IT",
+ "hero": "learn/img/l-novels-la-nevicata-rosa-cover-jpg.webp",
+ "hearts": 5,
+ "ui": {
+  "start": "Start",
+  "check": "Check",
+  "next": "Continue",
+  "skip": "I don't know",
+  "retry": "Try again",
+  "again": "Do it again",
+  "back": "Back to the unit",
+  "great": [
+   "¡Muy bien!",
+   "¡Perfecto!",
+   "¡Correcto!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Correct answer:",
+  "almost": "Almost! Watch the accents:",
+  "done": "Unit complete!",
+  "lost": "You ran out of hearts",
+  "lostP": "No problem: every mistake is a word you now know a little better.",
+  "xp": "Total XP",
+  "acc": "Accuracy",
+  "time": "Time",
+  "ex": "{n} exercises",
+  "min": "≈ 8 minutes",
+  "hearts": "hearts",
+  "best": "Your best result",
+  "tap": "Tap the words in order",
+  "type": "Type here…",
+  "perfect": "Not a single mistake! ¡Increíble!",
+  "good": "Great job!",
+  "ok": "Well done! Do the unit again to improve your accuracy.",
+  "sound": "Sound",
+  "listen": "Listen",
+  "meaning": "Meaning:",
+  "yes": "True",
+  "no": "False",
+  "score": "Score",
+  "level": "Your level"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Match the pairs",
+   "pairs": [
+    [
+     "piove",
+     "it’s raining"
+    ],
+    [
+     "nevica",
+     "it’s snowing"
+    ],
+    [
+     "fa caldo",
+     "it’s hot"
+    ],
+    [
+     "fa freddo",
+     "it’s cold"
+    ],
+    [
+     "c’è il sole",
+     "it’s sunny"
+    ]
+   ]
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Domani io",
+   "after": "con Lorenzo.",
+   "options": [
+    "parlerò",
+    "parlero",
+    "parlerà"
+   ],
+   "answer": 0,
+   "es": "Tomorrow I’ll talk to Lorenzo."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Noi",
+   "after": "l’autobus alle dieci.",
+   "options": [
+    "prenderemo",
+    "prendremo",
+    "prenderete"
+   ],
+   "answer": 0,
+   "es": "We’ll take the bus at ten."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Sabato",
+   "after": "a Fiesole.",
+   "options": [
+    "andremo",
+    "anderemo",
+    "andaremo"
+   ],
+   "answer": 0,
+   "es": "On Saturday we’ll go to Fiesole.",
+   "why": "andare → andr-"
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Carlotta",
+   "after": "una festa.",
+   "options": [
+    "farà",
+    "farò",
+    "fara"
+   ],
+   "answer": 0,
+   "es": "Carlotta will throw a party."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "",
+   "after": "alla festa, Lorenzo?",
+   "options": [
+    "Verrai",
+    "Venirai",
+    "Verrà"
+   ],
+   "answer": 0,
+   "es": "Will you come to the party, Lorenzo?",
+   "why": "venire → verr-"
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Domani",
+   "after": "il mio compleanno.",
+   "options": [
+    "sarà",
+    "essera",
+    "sarò"
+   ],
+   "answer": 0,
+   "es": "Tomorrow will be my birthday."
+  },
+  {
+   "type": "choice",
+   "prompt": "What does it mean?",
+   "word": "Che tempo farà domani?",
+   "options": [
+    "What will the weather be like tomorrow?",
+    "What time is it tomorrow?",
+    "What will you do tomorrow?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "How do you say it?",
+   "word": "on the first of May",
+   "options": [
+    "il primo maggio",
+    "il uno maggio",
+    "al primo maggio"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "How do you say it?",
+   "word": "Today is the 3rd of March.",
+   "options": [
+    "Oggi è il 3 marzo.",
+    "Oggi è il terzo marzo.",
+    "Oggi è 3 di marzo."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "match",
+   "prompt": "Match the pairs",
+   "pairs": [
+    [
+     "gennaio",
+     "January"
+    ],
+    [
+     "aprile",
+     "April"
+    ],
+    [
+     "luglio",
+     "July"
+    ],
+    [
+     "settembre",
+     "September"
+    ],
+    [
+     "dicembre",
+     "December"
+    ]
+   ]
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Domani io ti",
+   "after": "alla stazione.",
+   "options": [
+    "cercherò",
+    "cercerò",
+    "cercarò"
+   ],
+   "answer": 0,
+   "es": "Tomorrow I’ll look for you at the station.",
+   "why": "-care → -cherò"
+  },
+  {
+   "type": "build",
+   "prompt": "Translate",
+   "es": "Tomorrow it will snow over Florence.",
+   "answer": [
+    "Domani",
+    "nevicherà",
+    "su",
+    "Firenze"
+   ],
+   "extra": [
+    "nevica",
+    "piove"
+   ]
+  },
+  {
+   "type": "build",
+   "prompt": "Translate",
+   "es": "Next week we’ll go to Rome.",
+   "answer": [
+    "La",
+    "settimana",
+    "prossima",
+    "andremo",
+    "a",
+    "Roma"
+   ],
+   "extra": [
+    "in",
+    "andiamo"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Choose the right answer",
+   "question": "Quando è il compleanno di Carlotta?",
+   "es": "When is Carlotta’s birthday?",
+   "options": [
+    "Il primo febbraio.",
+    "Il 20 gennaio.",
+    "Domani."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "True or false?",
+   "statement": "Domani ci sarà il sole, ma stanotte nevicherà.",
+   "answer": true,
+   "why": "Lorenzo says it will be sunny; the TV warns about the snow tonight."
+  },
+  {
+   "type": "tf",
+   "prompt": "True or false?",
+   "statement": "La neve su Firenze sarà bianca.",
+   "answer": false,
+   "why": "«La neve sarà… rosa»."
+  },
+  {
+   "type": "write",
+   "prompt": "Write it",
+   "es": "I’ll come.",
+   "answers": [
+    "Verrò",
+    "Verrò.",
+    "Io verrò",
+    "Io verrò."
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Write it",
+   "es": "It’s cold.",
+   "answers": [
+    "Fa freddo",
+    "Fa freddo."
+   ]
+  }
+ ],
+ "keyboard": [
+  "à",
+  "è",
+  "é",
+  "ì",
+  "ò",
+  "ù"
+ ]
+}

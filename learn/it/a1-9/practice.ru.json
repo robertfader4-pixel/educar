@@ -1,0 +1,302 @@
+{
+ "title": "Quanto costa?",
+ "subtitle": "Покупки, числа от 100, цвета, одежда, questo / quello.",
+ "speak": "it-IT",
+ "hero": "learn/img/l-novels-la-nevicata-rosa-cover-jpg.webp",
+ "hearts": 5,
+ "ui": {
+  "start": "Начать",
+  "check": "Проверить",
+  "next": "Дальше",
+  "skip": "Не знаю",
+  "retry": "Попробовать ещё раз",
+  "again": "Пройти ещё раз",
+  "back": "Вернуться к уроку",
+  "great": [
+   "¡Muy bien! Отлично!",
+   "¡Perfecto!",
+   "¡Correcto! Верно!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Правильный ответ:",
+  "almost": "Почти! Обратите внимание на ударения:",
+  "done": "Урок пройден!",
+  "lost": "Сердечки закончились",
+  "lostP": "Ничего страшного: каждая ошибка — это слово, которое вы теперь знаете чуть лучше.",
+  "xp": "Всего XP",
+  "acc": "Точность",
+  "time": "Время",
+  "ex": "{n} упражнений",
+  "min": "≈ 8 минут",
+  "hearts": "сердечек",
+  "best": "Ваш лучший результат",
+  "tap": "Нажимайте на слова по порядку",
+  "type": "Пишите здесь…",
+  "perfect": "Ни одной ошибки! ¡Increíble!",
+  "good": "Отличная работа!",
+  "ok": "Хорошо! Пройдите урок ещё раз, чтобы улучшить точность.",
+  "sound": "Звук",
+  "listen": "Слушать",
+  "meaning": "Значение:",
+  "yes": "Верно",
+  "no": "Неверно",
+  "score": "Баллы",
+  "level": "Ваш уровень"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Соедините пары",
+   "pairs": [
+    [
+     "rosso",
+     "красный"
+    ],
+    [
+     "verde",
+     "зелёный"
+    ],
+    [
+     "nero",
+     "чёрный"
+    ],
+    [
+     "giallo",
+     "жёлтый"
+    ],
+    [
+     "grigio",
+     "серый"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "prompt": "Соедините пары",
+   "pairs": [
+    [
+     "la sciarpa",
+     "шарф"
+    ],
+    [
+     "il cappotto",
+     "пальто"
+    ],
+    [
+     "la gonna",
+     "юбка"
+    ],
+    [
+     "le scarpe",
+     "туфли"
+    ],
+    [
+     "la camicia",
+     "рубашка"
+    ]
+   ]
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Quanto",
+   "after": "questa sciarpa?",
+   "options": [
+    "costa",
+    "costano",
+    "costi"
+   ],
+   "answer": 0,
+   "es": "Сколько стоит этот шарф?"
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Quanto",
+   "after": "queste scarpe?",
+   "options": [
+    "costano",
+    "costa",
+    "costate"
+   ],
+   "answer": 0,
+   "es": "Сколько стоят эти туфли?"
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "duecento",
+   "options": [
+    "200",
+    "2000",
+    "12"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "mille",
+   "options": [
+    "1000",
+    "100",
+    "1 000 000"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "120 евро",
+   "options": [
+    "centoventi euro",
+    "cento e venti euro",
+    "dodicento euro"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Carlotta compra una sciarpa",
+   "after": ".",
+   "options": [
+    "rossa",
+    "rosso",
+    "rosse"
+   ],
+   "answer": 0,
+   "es": "Карлотта покупает красный шарф."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Ho due gonne",
+   "after": ".",
+   "options": [
+    "rosa",
+    "rose",
+    "rosi"
+   ],
+   "answer": 0,
+   "es": "У меня две розовые юбки.",
+   "why": "rosa, blu, viola не меняются."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "",
+   "after": "pantaloni sono troppo cari.",
+   "options": [
+    "Questi",
+    "Questo",
+    "Queste"
+   ],
+   "answer": 0,
+   "es": "Эти брюки слишком дорогие."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Mi piace",
+   "after": "cappotto, lassù.",
+   "options": [
+    "quel",
+    "quello",
+    "quella"
+   ],
+   "answer": 0,
+   "es": "Мне нравится то пальто, наверху.",
+   "why": "il cappotto → quel cappotto"
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "Можно примерить?",
+   "options": [
+    "Posso provare?",
+    "Posso pagare?",
+    "Posso cercare?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "È troppo caro.",
+   "options": [
+    "Это слишком дорого.",
+    "Это очень дёшево.",
+    "Это слишком большое."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите",
+   "es": "Я плачу картой.",
+   "answer": [
+    "Pago",
+    "con",
+    "la",
+    "carta"
+   ],
+   "extra": [
+    "contanti",
+    "costa"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Выберите правильный ответ",
+   "question": "Quanto costa la sciarpa di seta?",
+   "es": "Сколько стоит шёлковый шарф?",
+   "options": [
+    "Centoventi euro.",
+    "Quarantacinque euro.",
+    "Cento euro."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "Carlotta compra la sciarpa rossa di lana.",
+   "answer": true,
+   "why": "«Prendo questa rossa»: шёлковый слишком дорогой."
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "Carlotta paga in contanti.",
+   "answer": false,
+   "why": "«Con la carta, grazie»."
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "Сколько это стоит?",
+   "answers": [
+    "Quanto costa?",
+    "Quanto costa"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "чёрное пальто",
+   "answers": [
+    "un cappotto nero"
+   ]
+  }
+ ],
+ "keyboard": [
+  "à",
+  "è",
+  "é",
+  "ì",
+  "ò",
+  "ù"
+ ]
+}

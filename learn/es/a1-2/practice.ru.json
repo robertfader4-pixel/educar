@@ -1,0 +1,310 @@
+{
+ "title": "Soy detective y vivo en Sinea",
+ "subtitle": "Профессии, правильные глаголы, отрицание и вопросы.",
+ "speak": "es-ES",
+ "hero": "learn/img/l-novels-el-tren-fantasma-cover-jpg.webp",
+ "hearts": 5,
+ "keyboard": [
+  "á",
+  "é",
+  "í",
+  "ó",
+  "ú",
+  "ñ",
+  "ü",
+  "¿",
+  "¡"
+ ],
+ "ui": {
+  "start": "Начать",
+  "check": "Проверить",
+  "next": "Дальше",
+  "skip": "Не знаю",
+  "retry": "Попробовать ещё раз",
+  "again": "Пройти ещё раз",
+  "back": "Вернуться к уроку",
+  "great": [
+   "¡Muy bien! Отлично!",
+   "¡Perfecto!",
+   "¡Correcto! Верно!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Правильный ответ:",
+  "almost": "Почти! Обратите внимание на ударения:",
+  "done": "Урок пройден!",
+  "lost": "Сердечки закончились",
+  "lostP": "Ничего страшного: каждая ошибка — это слово, которое вы теперь знаете чуть лучше.",
+  "xp": "Всего XP",
+  "acc": "Точность",
+  "time": "Время",
+  "ex": "{n} упражнений",
+  "min": "≈ 7 минут",
+  "hearts": "сердечек",
+  "best": "Ваш лучший результат",
+  "tap": "Нажимайте на слова по порядку",
+  "type": "Пишите здесь…",
+  "perfect": "Ни одной ошибки! ¡Increíble!",
+  "good": "Отличная работа!",
+  "ok": "Хорошо! Пройдите урок ещё раз, чтобы улучшить точность.",
+  "sound": "Звук",
+  "listen": "Слушать",
+  "meaning": "Значение:",
+  "yes": "Верно",
+  "no": "Неверно",
+  "score": "Баллы",
+  "level": "Ваш уровень"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Соедините пары",
+   "pairs": [
+    [
+     "trabajar",
+     "работать"
+    ],
+    [
+     "vivir",
+     "жить"
+    ],
+    [
+     "leer",
+     "читать"
+    ],
+    [
+     "escribir",
+     "писать"
+    ],
+    [
+     "buscar",
+     "искать"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "¿A qué te dedicas?",
+   "options": [
+    "Кем ты работаешь?",
+    "Где ты живёшь?",
+    "Сколько тебе лет?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Marcos",
+   "after": "en Sinea.",
+   "options": [
+    "vive",
+    "vivo",
+    "viven"
+   ],
+   "answer": 0,
+   "es": "Марко живёт в Синее."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Yo",
+   "after": "español todos los días.",
+   "options": [
+    "estudio",
+    "estudia",
+    "estudian"
+   ],
+   "answer": 0,
+   "es": "Я учу испанский каждый день."
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать по-испански?",
+   "word": "Я детектив.",
+   "options": [
+    "Soy detective.",
+    "Soy un detective.",
+    "Es detective."
+   ],
+   "answer": 0,
+   "why": "Перед профессией после ser артикль не нужен."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Natalia es",
+   "after": ".",
+   "options": [
+    "cardióloga",
+    "cardiólogo",
+    "cardiólogos"
+   ],
+   "answer": 0,
+   "es": "Наталья — кардиолог."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Nosotros",
+   "after": "novelas.",
+   "options": [
+    "leemos",
+    "leen",
+    "lee"
+   ],
+   "answer": 0,
+   "es": "Мы читаем романы."
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите на испанский",
+   "es": "Я работаю в больнице.",
+   "answer": [
+    "Trabajo",
+    "en",
+    "un",
+    "hospital"
+   ],
+   "extra": [
+    "trabaja",
+    "es"
+   ]
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Natalia y Luis",
+   "after": "español.",
+   "options": [
+    "hablan",
+    "habla",
+    "hablamos"
+   ],
+   "answer": 0,
+   "es": "Наталья и Луис говорят по-испански."
+  },
+  {
+   "type": "story",
+   "prompt": "Выберите правильный ответ",
+   "question": "¿Qué busca Marcos?",
+   "es": "Кого ищет Марко?",
+   "options": [
+    "Busca a su novia, Alicia.",
+    "Busca un hospital.",
+    "Vive en Sinea."
+   ],
+   "answer": 0,
+   "why": "Alicia исчезла неделю назад (El tren fantasma, гл. 1)."
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "No hablo ruso.",
+   "options": [
+    "Я не говорю по-русски.",
+    "Я говорю по-русски.",
+    "Ты не говоришь по-русски."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Marcos busca",
+   "after": "Alicia.",
+   "options": [
+    "a",
+    "en",
+    "de"
+   ],
+   "answer": 0,
+   "es": "Марко ищет Алисию.",
+   "why": "Перед человеком-дополнением ставится «a»."
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать по-испански?",
+   "word": "журналистка",
+   "options": [
+    "la periodista",
+    "la periodisto",
+    "el periodisto"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "Marcos tiene 35 años.",
+   "answer": true,
+   "why": "«Me llamo Marcos. Tengo 35 años.» — так начинается роман."
+  },
+  {
+   "type": "story",
+   "prompt": "Выберите правильный ответ",
+   "question": "— ¿Dónde vives, Natalia?",
+   "es": "Где ты живёшь, Наталья?",
+   "options": [
+    "Vivo en Moscú.",
+    "Soy cardióloga.",
+    "Me llamo Natalia."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите на испанский",
+   "es": "Марко не живёт в Москве.",
+   "answer": [
+    "Marcos",
+    "no",
+    "vive",
+    "en",
+    "Moscú"
+   ],
+   "extra": [
+    "vivo",
+    "es"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите по-испански",
+   "es": "Я живу в Москве.",
+   "answers": [
+    "Vivo en Moscú",
+    "Yo vivo en Moscú"
+   ]
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "¿Dónde vivís?",
+   "options": [
+    "Где ты живёшь? (по-аргентински)",
+    "Что ты пишешь?",
+    "Где вы работаете?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите по-испански",
+   "es": "Мне 35 лет.",
+   "hint": "Используйте фразу tengo … años",
+   "answers": [
+    "Tengo 35 años",
+    "Tengo treinta y cinco años"
+   ]
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "Natalia trabaja en un hospital.",
+   "answer": true,
+   "why": "Наталья — кардиолог, она работает в больнице в Москве."
+  }
+ ]
+}

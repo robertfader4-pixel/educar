@@ -1,0 +1,274 @@
+{
+ "title": "A família de Luiz",
+ "subtitle": "Семья, глагол ter, tem и há, притяжательные, dele / dela, прилагательные.",
+ "speak": "pt-BR",
+ "hero": "learn/img/l-novels-do-outro-lado-do-mundo-cover-jpg.webp",
+ "hearts": 5,
+ "ui": {
+  "start": "Начать",
+  "check": "Проверить",
+  "next": "Дальше",
+  "skip": "Не знаю",
+  "retry": "Попробовать ещё раз",
+  "again": "Пройти ещё раз",
+  "back": "Вернуться к уроку",
+  "great": [
+   "¡Muy bien! Отлично!",
+   "¡Perfecto!",
+   "¡Correcto! Верно!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Правильный ответ:",
+  "almost": "Почти! Обратите внимание на ударения:",
+  "done": "Урок пройден!",
+  "lost": "Сердечки закончились",
+  "lostP": "Ничего страшного: каждая ошибка — это слово, которое вы теперь знаете чуть лучше.",
+  "xp": "Всего XP",
+  "acc": "Точность",
+  "time": "Время",
+  "ex": "{n} упражнений",
+  "min": "≈ 7 минут",
+  "hearts": "сердечек",
+  "best": "Ваш лучший результат",
+  "tap": "Нажимайте на слова по порядку",
+  "type": "Пишите здесь…",
+  "perfect": "Ни одной ошибки! ¡Increíble!",
+  "good": "Отличная работа!",
+  "ok": "Хорошо! Пройдите урок ещё раз, чтобы улучшить точность.",
+  "sound": "Звук",
+  "listen": "Слушать",
+  "meaning": "Значение:",
+  "yes": "Верно",
+  "no": "Неверно",
+  "score": "Баллы",
+  "level": "Ваш уровень"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Соедините пары",
+   "pairs": [
+    [
+     "o pai",
+     "отец"
+    ],
+    [
+     "a mãe",
+     "мать"
+    ],
+    [
+     "a irmã",
+     "сестра"
+    ],
+    [
+     "o avô",
+     "дедушка"
+    ],
+    [
+     "a avó",
+     "бабушка"
+    ]
+   ]
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Luiz",
+   "after": "uma irmã.",
+   "options": [
+    "tem",
+    "tenho",
+    "têm"
+   ],
+   "answer": 0,
+   "es": "У Луиса есть сестра."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Eu",
+   "after": "20 anos.",
+   "options": [
+    "tenho",
+    "tem",
+    "temos"
+   ],
+   "answer": 0,
+   "es": "Мне 20 лет."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Nós",
+   "after": "um cachorro.",
+   "options": [
+    "temos",
+    "têm",
+    "tenho"
+   ],
+   "answer": 0,
+   "es": "У нас есть собака."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "",
+   "after": "mãe é professora.",
+   "options": [
+    "Minha",
+    "Meu",
+    "Minhas"
+   ],
+   "answer": 0,
+   "es": "Моя мама — учительница."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "",
+   "after": "pais moram no Brasil.",
+   "options": [
+    "Meus",
+    "Minhas",
+    "Meu"
+   ],
+   "answer": 0,
+   "es": "Мои родители живут в Бразилии."
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "os pais",
+   "options": [
+    "родители",
+    "отцы",
+    "братья"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "A irmã",
+   "after": "se chama Bia. (a irmã de Luiz)",
+   "options": [
+    "dele",
+    "dela",
+    "deles"
+   ],
+   "answer": 0,
+   "es": "Его сестру зовут Биа.",
+   "why": "Его → dele, её → dela."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Meu pai é alto e",
+   "after": "",
+   "options": [
+    "simpático",
+    "simpática",
+    "simpáticos"
+   ],
+   "answer": 0,
+   "es": "Мой папа высокий и симпатичный."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Na minha casa",
+   "after": "um gato.",
+   "options": [
+    "tem",
+    "têm",
+    "é"
+   ],
+   "answer": 0,
+   "es": "У меня дома есть кот."
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "бабушка",
+   "options": [
+    "a avó",
+    "o avô",
+    "a avô"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите",
+   "es": "У тебя есть братья или сёстры?",
+   "answer": [
+    "Você",
+    "tem",
+    "irmãos?"
+   ],
+   "extra": [
+    "tenho",
+    "é"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Выберите правильный ответ",
+   "question": "Como se chama o cachorro de Luiz?",
+   "es": "Как зовут собаку Луиса?",
+   "options": [
+    "Pelé.",
+    "Bia.",
+    "Paulo."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "A mãe de Luiz é professora.",
+   "answer": true,
+   "why": "«Esta é minha mãe, Ana. Ela é professora»."
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "мой отец",
+   "answers": [
+    "meu pai",
+    "o meu pai"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "У меня есть сестра.",
+   "answers": [
+    "Tenho uma irmã",
+    "Eu tenho uma irmã"
+   ]
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "«Tem» e «têm» têm pronúncias diferentes.",
+   "answer": false,
+   "why": "Они произносятся одинаково — разница только на письме."
+  }
+ ],
+ "keyboard": [
+  "á",
+  "â",
+  "ã",
+  "à",
+  "ç",
+  "é",
+  "ê",
+  "í",
+  "ó",
+  "ô",
+  "õ",
+  "ú"
+ ]
+}

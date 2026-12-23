@@ -1,0 +1,245 @@
+{
+ "title": "Bonjour ! Je m’appelle Sasha",
+ "subtitle": "Приветствия, знакомство, tu и vous, глагол ÊTRE.",
+ "speak": "fr-FR",
+ "hero": "learn/img/l-novels-la-voix-cover-jpg.webp",
+ "hearts": 5,
+ "ui": {
+  "start": "Начать",
+  "check": "Проверить",
+  "next": "Дальше",
+  "skip": "Не знаю",
+  "retry": "Попробовать ещё раз",
+  "again": "Пройти ещё раз",
+  "back": "Вернуться к уроку",
+  "great": [
+   "¡Muy bien! Отлично!",
+   "¡Perfecto!",
+   "¡Correcto! Верно!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Правильный ответ:",
+  "almost": "Почти! Обратите внимание на ударения:",
+  "done": "Урок пройден!",
+  "lost": "Сердечки закончились",
+  "lostP": "Ничего страшного: каждая ошибка — это слово, которое вы теперь знаете чуть лучше.",
+  "xp": "Всего XP",
+  "acc": "Точность",
+  "time": "Время",
+  "ex": "{n} упражнений",
+  "min": "≈ 7 минут",
+  "hearts": "сердечек",
+  "best": "Ваш лучший результат",
+  "tap": "Нажимайте на слова по порядку",
+  "type": "Пишите здесь…",
+  "perfect": "Ни одной ошибки! ¡Increíble!",
+  "good": "Отличная работа!",
+  "ok": "Хорошо! Пройдите урок ещё раз, чтобы улучшить точность.",
+  "sound": "Звук",
+  "listen": "Слушать",
+  "meaning": "Значение:",
+  "yes": "Верно",
+  "no": "Неверно",
+  "score": "Баллы",
+  "level": "Ваш уровень"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Соедините пары",
+   "pairs": [
+    [
+     "bonjour",
+     "здравствуйте"
+    ],
+    [
+     "merci",
+     "спасибо"
+    ],
+    [
+     "au revoir",
+     "до свидания"
+    ],
+    [
+     "bonne nuit",
+     "спокойной ночи"
+    ],
+    [
+     "de rien",
+     "не за что"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "Bonsoir",
+   "options": [
+    "Добрый вечер",
+    "Доброе утро",
+    "Спокойной ночи"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "Меня зовут Саша.",
+   "options": [
+    "Je m’appelle Sasha.",
+    "Tu t’appelles Sasha.",
+    "Je suis de Sasha."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Je",
+   "after": "Dima.",
+   "options": [
+    "suis",
+    "es",
+    "est"
+   ],
+   "answer": 0,
+   "es": "Я Дима."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Sasha",
+   "after": "de Sinea.",
+   "options": [
+    "est",
+    "sont",
+    "suis"
+   ],
+   "answer": 0,
+   "es": "Саша из Синеи."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Nous",
+   "after": "amis.",
+   "options": [
+    "sommes",
+    "êtes",
+    "sont"
+   ],
+   "answer": 0,
+   "es": "Мы друзья."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Vous",
+   "after": "de Paris ?",
+   "options": [
+    "êtes",
+    "es",
+    "sommes"
+   ],
+   "answer": 0,
+   "es": "Вы из Парижа?"
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "Enchantée",
+   "options": [
+    "Очень приятно (говорит женщина)",
+    "Очень приятно (говорит мужчина)",
+    "До скорого"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите",
+   "es": "Как тебя зовут?",
+   "answer": [
+    "Comment",
+    "tu",
+    "t’appelles"
+   ],
+   "extra": [
+    "vous",
+    "je"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Выберите правильный ответ",
+   "question": "Sasha est d’où ?",
+   "es": "Откуда Саша?",
+   "options": [
+    "Elle est de Sinea.",
+    "Elle est de Paris.",
+    "Je suis de Sinea."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "Вы (вежливо)",
+   "options": [
+    "vous",
+    "tu",
+    "nous"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "Dima est de Sinea.",
+   "answer": true,
+   "why": "«Moi aussi, je suis de Sinea», — говорит Дима."
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите",
+   "es": "Я живу в Синее.",
+   "answer": [
+    "J’habite",
+    "à",
+    "Sinea"
+   ],
+   "extra": [
+    "suis",
+    "de"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "Спасибо",
+   "answers": [
+    "merci"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "Я русская.",
+   "answers": [
+    "Je suis russe"
+   ]
+  }
+ ],
+ "keyboard": [
+  "é",
+  "è",
+  "ê",
+  "à",
+  "ç",
+  "ù",
+  "î",
+  "ô",
+  "’"
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "title": "Ciao! Mi chiamo Alessio",
+ "subtitle": "Приветствия, знакомство, местоимения и глагол ESSERE.",
+ "speak": "it-IT",
+ "hero": "learn/img/l-novels-ladro-di-cuori-cover-jpg.webp",
+ "hearts": 5,
+ "ui": {
+  "start": "Начать",
+  "check": "Проверить",
+  "next": "Дальше",
+  "skip": "Не знаю",
+  "retry": "Попробовать ещё раз",
+  "again": "Пройти ещё раз",
+  "back": "Вернуться к уроку",
+  "great": [
+   "¡Muy bien! Отлично!",
+   "¡Perfecto!",
+   "¡Correcto! Верно!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Правильный ответ:",
+  "almost": "Почти! Обратите внимание на ударения:",
+  "done": "Урок пройден!",
+  "lost": "Сердечки закончились",
+  "lostP": "Ничего страшного: каждая ошибка — это слово, которое вы теперь знаете чуть лучше.",
+  "xp": "Всего XP",
+  "acc": "Точность",
+  "time": "Время",
+  "ex": "{n} упражнений",
+  "min": "≈ 7 минут",
+  "hearts": "сердечек",
+  "best": "Ваш лучший результат",
+  "tap": "Нажимайте на слова по порядку",
+  "type": "Пишите здесь…",
+  "perfect": "Ни одной ошибки! ¡Increíble!",
+  "good": "Отличная работа!",
+  "ok": "Хорошо! Пройдите урок ещё раз, чтобы улучшить точность.",
+  "sound": "Звук",
+  "listen": "Слушать",
+  "meaning": "Значение:",
+  "yes": "Верно",
+  "no": "Неверно",
+  "score": "Баллы",
+  "level": "Ваш уровень"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Соедините пары",
+   "pairs": [
+    [
+     "ciao",
+     "привет"
+    ],
+    [
+     "grazie",
+     "спасибо"
+    ],
+    [
+     "arrivederci",
+     "до свидания"
+    ],
+    [
+     "buonanotte",
+     "спокойной ночи"
+    ],
+    [
+     "prego",
+     "пожалуйста (в ответ)"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "Buongiorno",
+   "options": [
+    "Добрый день",
+    "Спокойной ночи",
+    "До скорого"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "Меня зовут Алессио.",
+   "options": [
+    "Mi chiamo Alessio.",
+    "Ti chiami Alessio.",
+    "Sono di Alessio."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Io",
+   "after": "Laura.",
+   "options": [
+    "sono",
+    "sei",
+    "è"
+   ],
+   "answer": 0,
+   "es": "Я Лаура."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Alessio",
+   "after": "di Firenze.",
+   "options": [
+    "è",
+    "e",
+    "sono"
+   ],
+   "answer": 0,
+   "es": "Алессио из Флоренции."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Noi",
+   "after": "amici.",
+   "options": [
+    "siamo",
+    "sono",
+    "siete"
+   ],
+   "answer": 0,
+   "es": "Мы друзья."
+  },
+  {
+   "type": "fill",
+   "prompt": "Вставьте пропущенное слово",
+   "before": "Laura è",
+   "after": ".",
+   "options": [
+    "italiana",
+    "italiano",
+    "italiani"
+   ],
+   "answer": 0,
+   "es": "Лаура — итальянка."
+  },
+  {
+   "type": "choice",
+   "prompt": "Что это значит?",
+   "word": "Di dove sei?",
+   "options": [
+    "Откуда ты?",
+    "Как тебя зовут?",
+    "Как дела?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите",
+   "es": "Как тебя зовут?",
+   "answer": [
+    "Come",
+    "ti",
+    "chiami?"
+   ],
+   "extra": [
+    "mi",
+    "sei"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Выберите правильный ответ",
+   "question": "Di dove è Laura?",
+   "es": "Откуда Лаура?",
+   "options": [
+    "È di Firenze.",
+    "È di Mosca.",
+    "Sono di Firenze."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "Как это сказать на изучаемом языке?",
+   "word": "Вы (вежливо)",
+   "options": [
+    "Lei",
+    "voi",
+    "tu"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "Верно или неверно?",
+   "statement": "Alessio è russo.",
+   "answer": false,
+   "why": "Алессио — итальянец из Флоренции."
+  },
+  {
+   "type": "build",
+   "prompt": "Переведите",
+   "es": "Я из Москвы.",
+   "answer": [
+    "Sono",
+    "di",
+    "Mosca"
+   ],
+   "extra": [
+    "è",
+    "della"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "Спасибо",
+   "answers": [
+    "grazie"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Напишите",
+   "es": "Я итальянец.",
+   "answers": [
+    "Sono italiano",
+    "Io sono italiano"
+   ]
+  }
+ ],
+ "keyboard": [
+  "à",
+  "è",
+  "é",
+  "ì",
+  "ò",
+  "ù"
+ ]
+}

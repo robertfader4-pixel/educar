@@ -1,0 +1,289 @@
+{
+ "title": "Andiamo a Venezia!",
+ "subtitle": "A, in, da; transport; asking the way; the city.",
+ "speak": "it-IT",
+ "hero": "learn/img/l-novels-maschera-di-venezia-cover-jpg.webp",
+ "hearts": 5,
+ "ui": {
+  "start": "Start",
+  "check": "Check",
+  "next": "Continue",
+  "skip": "I don't know",
+  "retry": "Try again",
+  "again": "Do it again",
+  "back": "Back to the unit",
+  "great": [
+   "¡Muy bien!",
+   "¡Perfecto!",
+   "¡Correcto!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Correct answer:",
+  "almost": "Almost! Watch the accents:",
+  "done": "Unit complete!",
+  "lost": "You ran out of hearts",
+  "lostP": "No problem: every mistake is a word you now know a little better.",
+  "xp": "Total XP",
+  "acc": "Accuracy",
+  "time": "Time",
+  "ex": "{n} exercises",
+  "min": "≈ 8 minutes",
+  "hearts": "hearts",
+  "best": "Your best result",
+  "tap": "Tap the words in order",
+  "type": "Type here…",
+  "perfect": "Not a single mistake! ¡Increíble!",
+  "good": "Great job!",
+  "ok": "Well done! Do the unit again to improve your accuracy.",
+  "sound": "Sound",
+  "listen": "Listen",
+  "meaning": "Meaning:",
+  "yes": "True",
+  "no": "False",
+  "score": "Score",
+  "level": "Your level"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Match the pairs",
+   "pairs": [
+    [
+     "il ponte",
+     "bridge"
+    ],
+    [
+     "la piazza",
+     "square"
+    ],
+    [
+     "il biglietto",
+     "ticket"
+    ],
+    [
+     "la chiesa",
+     "church"
+    ],
+    [
+     "il negozio",
+     "shop"
+    ]
+   ]
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Domani andiamo",
+   "after": "Venezia.",
+   "options": [
+    "a",
+    "in",
+    "da"
+   ],
+   "answer": 0,
+   "es": "Tomorrow we’re going to Venice.",
+   "why": "A city → a."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Natalia vuole andare",
+   "after": "Italia.",
+   "options": [
+    "in",
+    "a",
+    "al"
+   ],
+   "answer": 0,
+   "es": "Natalia wants to go to Italy.",
+   "why": "A country → in."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Roberto va",
+   "after": "stazione.",
+   "options": [
+    "alla",
+    "a",
+    "in la"
+   ],
+   "answer": 0,
+   "es": "Roberto is going to the station.",
+   "why": "a + la = alla"
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Stasera vado",
+   "after": "Natalia.",
+   "options": [
+    "da",
+    "a",
+    "in"
+   ],
+   "answer": 0,
+   "es": "Tonight I’m going to Natalia’s.",
+   "why": "To a person → da."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Arriviamo a San Marco",
+   "after": ".",
+   "options": [
+    "a piedi",
+    "in piedi",
+    "con i piedi"
+   ],
+   "answer": 0,
+   "es": "We arrive at San Marco on foot."
+  },
+  {
+   "type": "choice",
+   "prompt": "What does it mean?",
+   "word": "in vaporetto",
+   "options": [
+    "by water bus",
+    "by plane",
+    "on foot"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "prompt": "What does it mean?",
+   "word": "Giri a sinistra.",
+   "options": [
+    "Turn left.",
+    "Turn right.",
+    "Go straight on."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "How do you say it?",
+   "word": "Excuse me, where is the station?",
+   "options": [
+    "Scusi, dov’è la stazione?",
+    "Scusi, come è la stazione?",
+    "Scusi, quando è la stazione?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Quanto ci vuole? —",
+   "after": "dieci minuti.",
+   "options": [
+    "Ci vogliono",
+    "Ci vuole",
+    "C’è"
+   ],
+   "answer": 0,
+   "es": "How long does it take? — Ten minutes.",
+   "why": "Several minutes → ci vogliono."
+  },
+  {
+   "type": "reverse",
+   "prompt": "How do you say it?",
+   "word": "Is it far?",
+   "options": [
+    "È lontano?",
+    "È vicino?",
+    "È dritto?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "build",
+   "prompt": "Translate",
+   "es": "Cross the bridge and turn right.",
+   "answer": [
+    "Attraversi",
+    "il",
+    "ponte",
+    "e",
+    "giri",
+    "a",
+    "destra"
+   ],
+   "extra": [
+    "sinistra",
+    "in"
+   ]
+  },
+  {
+   "type": "build",
+   "prompt": "Translate",
+   "es": "We go back home by train.",
+   "answer": [
+    "Torniamo",
+    "a",
+    "casa",
+    "in",
+    "treno"
+   ],
+   "extra": [
+    "da",
+    "al"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Choose the right answer",
+   "question": "Come vogliono arrivare a San Marco Roberto e Natalia?",
+   "es": "How do Roberto and Natalia want to get to San Marco?",
+   "options": [
+    "A piedi.",
+    "In gondola.",
+    "In vaporetto."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "True or false?",
+   "statement": "Per arrivare a San Marco a piedi ci vogliono trenta minuti.",
+   "answer": true,
+   "why": "«Ci vogliono trenta minuti»."
+  },
+  {
+   "type": "tf",
+   "prompt": "True or false?",
+   "statement": "A Venezia ci sono molte macchine.",
+   "answer": false,
+   "why": "In Venice there are only boats and feet!"
+  },
+  {
+   "type": "write",
+   "prompt": "Write it",
+   "es": "on foot",
+   "answers": [
+    "a piedi"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Write it",
+   "es": "I’m going to the bar.",
+   "answers": [
+    "Vado al bar",
+    "Vado al bar.",
+    "Io vado al bar",
+    "Io vado al bar."
+   ]
+  }
+ ],
+ "keyboard": [
+  "à",
+  "è",
+  "é",
+  "ì",
+  "ò",
+  "ù"
+ ]
+}

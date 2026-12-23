@@ -1,0 +1,286 @@
+{
+ "title": "Voglio trovare Alice",
+ "subtitle": "Volere, potere, dovere, sapere or conoscere, venire and uscire.",
+ "speak": "it-IT",
+ "hero": "learn/img/l-novels-il-treno-fantasma-cover-jpg.webp",
+ "hearts": 5,
+ "ui": {
+  "start": "Start",
+  "check": "Check",
+  "next": "Continue",
+  "skip": "I don't know",
+  "retry": "Try again",
+  "again": "Do it again",
+  "back": "Back to the unit",
+  "great": [
+   "¡Muy bien!",
+   "¡Perfecto!",
+   "¡Correcto!",
+   "¡Excelente!",
+   "¡Bravo!"
+  ],
+  "wrong": "Correct answer:",
+  "almost": "Almost! Watch the accents:",
+  "done": "Unit complete!",
+  "lost": "You ran out of hearts",
+  "lostP": "No problem: every mistake is a word you now know a little better.",
+  "xp": "Total XP",
+  "acc": "Accuracy",
+  "time": "Time",
+  "ex": "{n} exercises",
+  "min": "≈ 8 minutes",
+  "hearts": "hearts",
+  "best": "Your best result",
+  "tap": "Tap the words in order",
+  "type": "Type here…",
+  "perfect": "Not a single mistake! ¡Increíble!",
+  "good": "Great job!",
+  "ok": "Well done! Do the unit again to improve your accuracy.",
+  "sound": "Sound",
+  "listen": "Listen",
+  "meaning": "Meaning:",
+  "yes": "True",
+  "no": "False",
+  "score": "Score",
+  "level": "Your level"
+ },
+ "exercises": [
+  {
+   "type": "match",
+   "prompt": "Match the pairs",
+   "pairs": [
+    [
+     "volere",
+     "to want"
+    ],
+    [
+     "potere",
+     "can, to be able"
+    ],
+    [
+     "dovere",
+     "must, to have to"
+    ],
+    [
+     "uscire",
+     "to go out"
+    ],
+    [
+     "venire",
+     "to come"
+    ]
+   ]
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Marco",
+   "after": "trovare Alice.",
+   "options": [
+    "vuole",
+    "voglio",
+    "vogliono"
+   ],
+   "answer": 0,
+   "es": "Marco wants to find Alice."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Mi",
+   "after": "aiutare?",
+   "options": [
+    "può",
+    "posso",
+    "puoi"
+   ],
+   "answer": 0,
+   "es": "Can you (formal) help me?",
+   "why": "Lei (formal you) takes the 3rd person: può."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Noi",
+   "after": "partire alle otto.",
+   "options": [
+    "dobbiamo",
+    "dovete",
+    "devono"
+   ],
+   "answer": 0,
+   "es": "We have to leave at eight."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Tu",
+   "after": "venire con me?",
+   "options": [
+    "vuoi",
+    "vuole",
+    "volete"
+   ],
+   "answer": 0,
+   "es": "Do you want to come with me?"
+  },
+  {
+   "type": "choice",
+   "prompt": "What does it mean?",
+   "word": "Non posso.",
+   "options": [
+    "I can’t.",
+    "I don’t want to.",
+    "I don’t know."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Non",
+   "after": "dove si ferma il treno.",
+   "options": [
+    "so",
+    "conosco",
+    "sono"
+   ],
+   "answer": 0,
+   "es": "I don’t know where the train stops.",
+   "why": "A fact → sapere."
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "",
+   "after": "questa ragazza?",
+   "options": [
+    "Conosci",
+    "Sai",
+    "Sei"
+   ],
+   "answer": 0,
+   "es": "Do you know this girl?",
+   "why": "A person → conoscere."
+  },
+  {
+   "type": "choice",
+   "prompt": "What does it mean?",
+   "word": "Sai nuotare?",
+   "options": [
+    "Can you swim?",
+    "Do you want to swim?",
+    "Do you have to swim?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "reverse",
+   "prompt": "How do you say it?",
+   "word": "I come from Naples.",
+   "options": [
+    "Vengo da Napoli.",
+    "Vieni da Napoli.",
+    "Esco da Napoli."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "fill",
+   "prompt": "Fill in the missing word",
+   "before": "Stasera io",
+   "after": "con gli amici.",
+   "options": [
+    "esco",
+    "usco",
+    "esce"
+   ],
+   "answer": 0,
+   "es": "Tonight I’m going out with friends."
+  },
+  {
+   "type": "build",
+   "prompt": "Translate",
+   "es": "I have to find Alice.",
+   "answer": [
+    "Devo",
+    "trovare",
+    "Alice"
+   ],
+   "extra": [
+    "voglio",
+    "conosco"
+   ]
+  },
+  {
+   "type": "build",
+   "prompt": "Translate",
+   "es": "I don’t say anything to anybody.",
+   "answer": [
+    "Non",
+    "dico",
+    "niente",
+    "a",
+    "nessuno"
+   ],
+   "extra": [
+    "so",
+    "mai"
+   ]
+  },
+  {
+   "type": "story",
+   "prompt": "Choose the right answer",
+   "question": "Dove si ferma il treno fantasma?",
+   "es": "Where does the ghost train stop?",
+   "options": [
+    "Alla vecchia stazione, a mezzanotte.",
+    "Davanti alla casa di Marco.",
+    "A Napoli, la mattina."
+   ],
+   "answer": 0
+  },
+  {
+   "type": "tf",
+   "prompt": "True or false?",
+   "statement": "Franco conosce Alice.",
+   "answer": false,
+   "why": "«No, non la conosco», says Franco."
+  },
+  {
+   "type": "tf",
+   "prompt": "True or false?",
+   "statement": "Marco deve essere alla stazione alle undici e mezza.",
+   "answer": true,
+   "why": "Franco: «deve essere lì alle undici e mezza»."
+  },
+  {
+   "type": "write",
+   "prompt": "Write it",
+   "es": "May I come in?",
+   "answers": [
+    "Posso entrare?",
+    "Posso entrare"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Write it",
+   "es": "I know Franco.",
+   "answers": [
+    "Conosco Franco",
+    "Conosco Franco.",
+    "Io conosco Franco",
+    "Io conosco Franco."
+   ]
+  }
+ ],
+ "keyboard": [
+  "à",
+  "è",
+  "é",
+  "ì",
+  "ò",
+  "ù"
+ ]
+}
