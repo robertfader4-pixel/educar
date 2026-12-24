@@ -50,6 +50,39 @@ with sync_playwright() as p:
     add('ciao3','it','manual','Ciao, amore! 3','B1',B,img(L/'ciao3/assets/img/u01-cover.jpg','ciao3'),
         [u(x['t'], B, x['s'], x['n'] <= mx, n=x['n']) for x in c3],
         ['Italiano B1: ciudades, etruscos y las novelas de Roberto Fader, lección por lección.','Итальянский B1: города, этруски и романы Роберто Фадера, урок за уроком.','Italiano B1: città, etruschi e i romanzi di Roberto Fader, lezione dopo lezione.','Italian B1: cities, Etruscans and Roberto Fader’s novels, lesson by lesson.'])
+    # ── Ti propongo una preposizione ──
+    B = GR+'preposiciones/'
+    PR = [('A e IN: ciudades, países, islas','A e IN: città, paesi, isole','A and IN: cities, countries, islands'),
+        ('DI: de quién, de dónde, de qué','DI: di chi, di dove, di che cosa','DI: whose, from where, about what'),
+        ('DA: de dónde, en casa de quién','DA: da dove, da chi','DA: from where, at whose place'),
+        ('Lugares habituales y transportes','Luoghi abituali e mezzi di trasporto','Everyday places and transport'),
+        ('CON y SENZA','CON e SENZA','CON and SENZA'),
+        ('PER: para quién, para qué, por qué','PER: per chi, per che cosa, perché','PER: for whom, what for, why'),
+        ('SU, TRA y FRA','SU, TRA e FRA','SU, TRA and FRA'),
+        ('Repaso: las preposiciones simples','Ripasso: le preposizioni semplici','Review: simple prepositions'),
+        ('A y DI con artículo','A e DI con l’articolo','A and DI with the article'),
+        ('IN y SU con artículo','IN e SU con l’articolo','IN and SU with the article'),
+        ('DA con artículo: dónde, adónde, de dónde','DA con l’articolo: dove e da dove','DA with the article: where, where to, where from'),
+        ('Las preposiciones de tiempo','Le preposizioni di tempo','Prepositions of time'),
+        ('DI y las cantidades','DI e le quantità','DI and quantities'),
+        ('Dónde está: vicino a, davanti a…','Dov’è: vicino a, davanti a…','Where it is: vicino a, davanti a…'),
+        ('Repaso: un caso con preposiciones','Ripasso: un giallo con le preposizioni','Review: a detective story with prepositions'),
+        ('Verbo + A, DI + infinitivo','Verbo + A, DI + infinito','Verb + A, DI + infinitive'),
+        ('Los verbos y sus preposiciones','I verbi e le loro preposizioni','Verbs and their prepositions'),
+        ('DA: para qué sirve, cómo es','DA: a che cosa serve, com’è','DA: purpose and description'),
+        ('Comparaciones y voz pasiva','Comparativi e passivo','Comparisons and the passive'),
+        ('Pronombres, CUI, CI y NE','Pronomi, CUI, CI e NE','Pronouns, CUI, CI and NE'),
+        ('Expresiones fijas','Espressioni fisse','Set expressions'),
+        ('Los errores típicos','Gli errori tipici','Typical mistakes'),
+        ('La carta de Roberto y el test final','La lettera di Roberto e il test finale','Roberto’s letter and the final test')]
+    def pre(f): return re.search(r'title:"([^"]+)",ru:"([^"]+)"', (R/'preposiciones/content'/f).read_text(encoding='utf8')).groups()
+    pu = []
+    for n, (es, it, en) in enumerate(PR, 1):
+        t, ru = pre(f'u{n:02}.js'); pu.append(u(t, B+f'#/u/{n}', n=n, subs={'es': es, 'ru': ru, 'it': it, 'en': en}))
+    for f, k, es, it, en in (('p2-tabelle','tabelle','Las tablas principales','Le tabelle principali','The main tables'), ('p3-russo','russo','Del ruso al italiano','Dal russo all’italiano','From Russian to Italian'), ('p4-verbi','verbi','Diccionario de verbos con su preposición','Dizionario dei verbi con la loro preposizione','Dictionary of verbs with their prepositions')):
+        t, ru = pre(f+'.js'); pu.append(u(t, B+'#/p/'+k, extra=1, subs={'es': es, 'ru': ru, 'it': it, 'en': en}))
+    add('preposizioni','it','manual','Ti propongo una preposizione','A1–B1',B,img(R/'preposiciones/img/copertina.jpg','preposizioni'),pu,
+        ['Las preposiciones italianas explicadas en ruso, de «sono a Roma» a «la donna di cui parlo», con una carta de amor.','Итальянские предлоги с объяснениями на русском: от «sono a Roma» до «la donna di cui parlo», и одно любовное письмо.','Le preposizioni italiane spiegate in russo, da «sono a Roma» a «la donna di cui parlo», con una lettera d’amore.','Italian prepositions explained in Russian, from “sono a Roma” to “la donna di cui parlo”, with a love letter.'])
     B = GH+'dc/'
     st = ev('dc/', 'OUTSIDERS.steps')
     add('outsiders','en','manual','Outsiders','',B,img(L/'dc/unit1/img/friends.jpg','outsiders',640),
